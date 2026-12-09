@@ -1,0 +1,242 @@
+{
+  "publication": {
+    "title": "世界脈動",
+    "tagline": "在每個時區的晨昏裡，靜靜閱讀世界與日常。",
+    "issue_number": "第 001 期",
+    "issue_date": "2026-12-09",
+    "issue_date_display": "二〇二六年十二月九日"
+  },
+  "lead_article_id": "global-01",
+  "regions": [
+    {
+      "region": "global",
+      "region_label": "世界",
+      "city_label": "格林威治",
+      "timezone": "UTC",
+      "articles": [
+        {
+          "id": "global-01",
+          "is_headline": true,
+          "category": "國際要聞",
+          "title": "葉門胡塞武裝襲擊利雅德地標王國塔釀13傷",
+          "summary": "葉門親伊朗的胡塞武裝於9日凌晨空襲沙烏地阿拉伯首都利雅德地標「王國塔」周邊，造成7名沙國公民與6名外籍居民共13人受傷。這是利雅德市中心摩天大樓一週內第三度遇襲，也是11月以來第六起針對高樓的攻擊。隨著美以對伊朗發動打擊引發區域戰火外溢，胡塞武裝持續擴大襲擊沙國基礎設施與經濟象徵，不僅使2022年聯合國斡旋的停火協議瓦解，其逼近紅海與曼德海峽的動向更令波斯灣能源航運與區域安全持續緊繃。",
+          "source_name": "The Guardian / Reuters",
+          "source_url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "global-02",
+          "is_headline": false,
+          "category": "科學探索",
+          "title": "NASA羅曼太空望遠鏡首批深空影像公開",
+          "summary": "美國太空總署公布新一代「南希·格蕾絲·羅曼太空望遠鏡」首批觀測影像，清晰捕捉船底座星雲、獵戶座星雲與銀河系中心景象。這座造價43億美元的望遠鏡視野比哈伯寬百倍，未來將繪製深空星圖、探索暗物質與暗能量，並預計發掘約10萬顆系外行星。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
+          "published_at": "2026-12-07"
+        },
+        {
+          "id": "global-03",
+          "is_headline": false,
+          "category": "文化遺產",
+          "title": "巴黎聖母院揭幕六扇當代彩繪玻璃窗引文資論戰",
+          "summary": "巴黎聖母院7日正式揭幕由法國當代畫家塔布雷設計、耗資400萬歐元的六扇現代彩繪玻璃窗，為2019年大火後的修復工程添上現代色彩。然而新窗替換了未受火災損毀的19世紀原窗，引發文資團體抗議與訴訟；撤下的舊窗將移至巴黎近郊皮耶楓城堡展出。",
+          "source_name": "The Guardian / AFP",
+          "source_url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+          "published_at": "2026-12-07"
+        },
+        {
+          "id": "global-04",
+          "is_headline": false,
+          "category": "氣候生活",
+          "title": "冰島氣候部長示警大西洋洋流崩潰恐成生存威脅",
+          "summary": "冰島環境與氣候部長約翰松警告，調節西歐氣候與熱帶季風的「大西洋經向翻轉環流」持續減弱，一旦跨越臨界點並崩潰，將重創漁業、糧食與交通等民生系統。冰島已將此列為國家安全威脅，近期更與百名國際專家舉行風險兵推，呼籲各國加速減碳因應。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+          "published_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "region": "us",
+      "region_label": "美國",
+      "city_label": "紐約",
+      "timezone": "America/New_York",
+      "articles": [
+        {
+          "id": "us-01",
+          "is_headline": true,
+          "category": "財經政策",
+          "title": "聯準會利率決議在即，川普施壓降息引發獨立性關注",
+          "summary": "美國聯邦準備理事會於9日舉行利率決策會議，市場普遍預期主席華許將帶領決策小組升息一碼至約4.1%，為三個月來第二度調升，以抑制10月升至3.3%的核心通膨。總統川普則於會前致信理事並公開施壓，主張降息有助推升經濟成長，再度引發央行獨立性爭議。雖全美汽油均價近月降至每加侖3.46美元，但第三季經濟成長率達4.3%，強勁消費使通膨難解，利率決議將直接影響民眾房貸與車貸負擔。",
+          "source_name": "PBS NewsHour",
+          "source_url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "us-02",
+          "is_headline": false,
+          "category": "交通民生",
+          "title": "紐約地鐵增派警力與國民兵巡邏，強化節慶季乘車安全",
+          "summary": "紐約地鐵日前發生華裔廚師遇襲身亡事件，引發各界對乘車安全的關注。紐約州與市政府宣布每日增派100名警員進駐地鐵，國民兵巡邏範圍亦擴大至200座車站，並視需求增訓300名兵力，強化維安措施將至少持續至年底假期結束。",
+          "source_name": "PBS NewsHour",
+          "source_url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
+          "published_at": "2026-12-08"
+        },
+        {
+          "id": "us-03",
+          "is_headline": false,
+          "category": "民生消費",
+          "title": "亞馬遜生鮮當日配送擴及逾三千城鎮，會員滿額免運",
+          "summary": "亞馬遜將生鮮雜貨當日配送服務擴展至全美逾3,000座城鎮，Prime會員購買蔬果、肉品與日用品滿25美元即可享免費當日送達，部分地區另提供付費一小時急配，並新增香蕉熟度挑選、出貨前補單與共享採購清單等功能。",
+          "source_name": "USA Today",
+          "source_url": "https://www.usatoday.com/story/shopping/grocery/food/2026/12/08/amazon-prime-free-same-day-grocery-delivery/93151566007/",
+          "published_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "region": "eu",
+      "region_label": "歐洲",
+      "city_label": "巴黎",
+      "timezone": "Europe/Paris",
+      "articles": [
+        {
+          "id": "eu-01",
+          "is_headline": true,
+          "category": "歐洲政治",
+          "title": "德國極右翼首度執政邦政府，戰後政治防火牆遭打破",
+          "summary": "德國薩克森－安哈特邦議會8日選出極右翼另類選擇黨（AfD）的西格蒙德出任邦總理，成為1945年二戰以來首位極右翼邦首長，打破主流政黨長年維持的「政治防火牆」。AfD在9月邦選拿下39席，本次於第二輪秘密投票獲44票過半，顯示至少5名他黨議員跑票。總理梅爾茨稱此為「深刻轉折點」，強調民主體制依然穩固。西格蒙德已提出百日計畫，主張限縮公共媒體、推行民族主義課程並加速遣返無證移民，引發議會內外強烈抗議。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "published_at": "2026-12-08"
+        },
+        {
+          "id": "eu-02",
+          "is_headline": false,
+          "category": "文化觀光",
+          "title": "羅馬古角鬥士訓練場修復完工，首度全面開放參觀",
+          "summary": "緊鄰羅馬競技場的古角鬥士訓練學校「大訓練場」獲歐盟基金挹注350萬歐元修復後，首度全面對外開放。這座建於公元一世紀的遺址曾設有三千席迷你競技場與地下通道，現增設無障礙步道，讓遊客近距離走進古羅馬歷史。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+          "published_at": "2026-12-08"
+        },
+        {
+          "id": "eu-03",
+          "is_headline": false,
+          "category": "城市生活",
+          "title": "班克西倫敦白廳揭曉街頭新作，致敬已故影星米高肯恩",
+          "summary": "神秘街頭藝術家班克西在倫敦白廳建築外牆推出新作，致敬上週辭世、享耆壽93歲的影帝米高肯恩。作品巧用兩支監視器作雙眼，下方噴漆繪出鼻子與微笑，勾勒出肯恩面孔，迅速吸引周邊上班族與各國遊客駐足拍照。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/artanddesign/2026/dec/07/banksy-pays-tribute-to-michael-caine-artwork-london",
+          "published_at": "2026-12-07"
+        },
+        {
+          "id": "eu-04",
+          "is_headline": false,
+          "category": "生態社會",
+          "title": "波蘭九頭歐洲野牛深陷沼澤，保育員與消防員合力救出",
+          "summary": "波蘭西部森林近日有九頭歐洲野牛深陷泥濘沼澤，由於這種歐洲最重陸生動物體重可達900公斤，救援相當棘手。經路人通報，當地保育團體、消防隊與林務人員動用絞盤與繩索，耗時三小時將野牛逐一拉出脫險，現場照片在當地引發熱議。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
+          "published_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "region": "jp",
+      "region_label": "日本",
+      "city_label": "東京",
+      "timezone": "Asia/Tokyo",
+      "articles": [
+        {
+          "id": "jp-01",
+          "is_headline": true,
+          "category": "民生政策",
+          "title": "高市內閣擬推勤勞家庭補助，年領最高28萬日圓",
+          "summary": "日本首相高市早苗12月7日在參議院說明勤勞家庭補助構想，擬自2029年度起向符合資格的就業者每人年發最高約10萬日圓，每名子女加發4萬日圓，雙薪四口家庭最高可領約28萬日圓。配套法案規劃自2027年4月起，先將食品及非酒精飲料消費稅由8%降至1%為期兩年，待恢復稅率後再擴大現金補助。高市強調財源將取自稅收成長與外匯特別會計盈餘，不發赤字國債，目前正爭取在野黨支持讓法案過關。",
+          "source_name": "The Japan Times",
+          "source_url": "https://www.japantimes.co.jp/news/2026/12/07/japan/politics/takaichi-tax-debate-benefit/",
+          "published_at": "2026-12-07"
+        },
+        {
+          "id": "jp-02",
+          "is_headline": false,
+          "category": "航空交通",
+          "title": "日本多家航空系統故障，羽田等機場數十航班停飛",
+          "summary": "日本航空與全日空12月9日中午起在東京羽田等全國多座機場發生旅客系統故障，波及安檢、行李託運與登機掃描作業，部分改採人工處理。截至下午，日航取消84班國內線、逾9,200名旅客受影響，AIRDO等業者亦傳異常，系統已於下午陸續修復。",
+          "source_name": "The Japan Times",
+          "source_url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "jp-03",
+          "is_headline": false,
+          "category": "觀光文化",
+          "title": "東京皇居斥資75億升級設施，搶攻海外觀光客",
+          "summary": "日本宮內廳投入約75億日圓翻新東京皇居周邊觀光設施，部分經費源自出國稅，增設木造玻璃遊客中心、猿田彥咖啡館與紀念品店，並整修重開三之丸尚藏館。目前該館每日吸引逾兩千名訪客，但外國旅客僅占約1%，館方將優化預約與多語導覽以招攬國際客群。",
+          "source_name": "The Japan Times",
+          "source_url": "https://www.japantimes.co.jp/news/2026/12/09/japan/tokyo-imperial-palace-new-offerings/",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "jp-04",
+          "is_headline": false,
+          "category": "氣象生活",
+          "title": "東京12月三度破20度，創136年暖冬與年雨量紀錄",
+          "summary": "東京都心12月8日刷新兩項氣象紀錄：今年累計年降水量達2,235.5毫米，睽違88年改寫歷史新高；同日下午氣溫飆至21.9度，本月第三度突破20度，為1890年以來136年首見。氣象單位提醒9日起將轉雨降溫回歸冬季氣候，民眾須留意溫差。",
+          "source_name": "FNNプライムオンライン",
+          "source_url": "https://www.fnn.jp/articles/-/1167751",
+          "published_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "region": "tw",
+      "region_label": "台灣",
+      "city_label": "台北",
+      "timezone": "Asia/Taipei",
+      "articles": [
+        {
+          "id": "tw-01",
+          "is_headline": true,
+          "category": "交通建設",
+          "title": "台灣高鐵斥資249億再購12組新車，運能增逾七成",
+          "summary": "台灣高鐵董事會12月9日通過決議，斥資約新台幣249.41億元，向日本日立東芝聯盟再度採購12組新世代列車N700ST，預計下週於東京簽約。受惠疫後旅運需求爆發，高鐵2026年截至11月底日均運量達23.3萬人次，提前九年達成原訂2035年目標。新車預計自2028年8月起分批抵台，至2030年底全數24組新世代列車到位後，車隊規模將擴充至58組、運能大增71%，尖峰時段每5至10分鐘即可發車。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612090238.aspx",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "tw-02",
+          "is_headline": false,
+          "category": "產經貿易",
+          "title": "11月出口連37紅創紀錄，前11月破8千億美元",
+          "summary": "財政部12月9日公布11月海關貿易統計，單月出口927.3億美元、年增44.8%，寫下連37紅史上最長上升週期；前11月累計出口8,510.2億美元首度破8,000億美元，受惠AI商機與年底備貨潮，電子零組件及傳產全面走強。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/afe/202612090258.aspx",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "tw-03",
+          "is_headline": false,
+          "category": "藝文展覽",
+          "title": "托雷多美術館珍藏登台，莫內巨幅睡蓮台北展出",
+          "summary": "「托雷多美術館珍藏展Ⅱ」12月12日起於台北富邦美術館登場，展期至明年4月13日。展覽匯集莫內、梵谷、畢卡索等53位大師共57件真跡，焦點包含高寬逾2公尺的莫內巨幅《睡蓮》及莫蘭迪靜物畫，並設親子說明牌推廣美學教育。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/acul/202612090314.aspx",
+          "published_at": "2026-12-09"
+        },
+        {
+          "id": "tw-04",
+          "is_headline": false,
+          "category": "天氣生活",
+          "title": "東北季風接力襲台，北東部防大雨下週探16度",
+          "summary": "中央氣象署12月9日指出，未來一週東北季風接力影響，11、12日雨勢最顯著，基隆北海岸及東半部須防局部大雨，北台灣全天濕涼約19至21度。14、15日冷空氣增強，預估15日清晨北部與宜蘭低溫下探16度，外出須注意保暖。",
+          "source_name": "聯合新聞網 UDN",
+          "source_url": "https://udn.com/news/story/7266/9930189",
+          "published_at": "2026-12-09"
+        }
+      ]
+    }
+  ]
+}

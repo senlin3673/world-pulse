@@ -1188,7 +1188,13 @@ body {
 
   .masthead-meta {
     font-size: 0.75rem;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.04em;
+    gap: 8px;
+  }
+
+  .masthead-meta-group {
+    gap: 8px;
+    white-space: nowrap;
   }
 
   .masthead-title-row {
@@ -1339,8 +1345,6 @@ body {
         <span id="meta-issue-date">二〇二六年十二月九日</span>
       </div>
       <div class="masthead-meta-group">
-        <span id="meta-iso-date">2026-12-09</span>
-        <span class="meta-sep" aria-hidden="true"></span>
         <button type="button" class="archive-trigger" id="archive-trigger">往期日報</button>
       </div>
     </div>
@@ -2144,7 +2148,6 @@ body {
     document.getElementById("publication-tagline").textContent = pub.tagline;
     document.getElementById("meta-issue-number").textContent = pub.issue_number;
     document.getElementById("meta-issue-date").textContent = pub.issue_date_display;
-    document.getElementById("meta-iso-date").textContent = pub.issue_date;
     document.getElementById("stamp-issue-number").textContent = pub.issue_number;
     document.getElementById("stamp-issue-date").textContent = pub.issue_date_display;
     document.getElementById("footer-title").textContent = pub.title;

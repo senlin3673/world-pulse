@@ -1043,6 +1043,8 @@ body {
   border: 1px solid rgba(38, 70, 83, 0.36);
   padding: 3px 10px;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -2583,21 +2585,21 @@ body {
     const totalArticles = REGIONS.reduce((sum, r) => sum + (r.articles ? r.articles.length : 0), 0);
     let leadTitle = "";
     for (const r of REGIONS) {
-      const found = r.articles.find((a) => a.id === ISSUE.lead_article_id) || r.articles[0];
+      const found = r.articles.find((a) => a.id === ISSUE_DATA.lead_article_id) || r.articles[0];
       if (found) {
         leadTitle = found.title;
-        if (found.id === ISSUE.lead_article_id) break;
+        if (found.id === ISSUE_DATA.lead_article_id) break;
       }
     }
     return [
       {
-        issue_number: ISSUE.publication.issue_number,
-        issue_date: ISSUE.publication.issue_date,
-        issue_date_display: ISSUE.publication.issue_date_display,
+        issue_number: ISSUE_DATA.publication.issue_number,
+        issue_date: ISSUE_DATA.publication.issue_date,
+        issue_date_display: ISSUE_DATA.publication.issue_date_display,
         lead_title: leadTitle,
         region_count: REGIONS.length,
         article_count: totalArticles,
-        url: `./issues/${ISSUE.publication.issue_date}.html`
+        url: `./issues/${ISSUE_DATA.publication.issue_date}.html`
       }
     ];
   }
@@ -2640,7 +2642,7 @@ body {
       link.appendChild(dateCol);
       link.appendChild(mainCol);
 
-      if (item.issue_date === ISSUE.publication.issue_date) {
+      if (item.issue_date === ISSUE_DATA.publication.issue_date) {
         const tag = document.createElement("span");
         tag.className = "archive-item-tag";
         tag.textContent = "本期";

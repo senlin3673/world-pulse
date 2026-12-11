@@ -114,10 +114,10 @@
           "id": "uk-01",
           "is_headline": true,
           "category": "科技",
-          "title": "英國16歲以下社媒禁令2027年上路 Ofcom公布四大年齡驗證機制",
-          "summary": "英國通訊管理局（Ofcom）10日公布16歲以下社群媒體禁令的年齡驗證方案，預計2027年5月26日正式生效。16至18歲青少年須透過護照或駕照自拍比對、銀行帳戶查核、數位身分認證或人臉年齡估算等方式驗證身分；18歲以上成人則可另採信用卡或電信門號驗證。新制將涵蓋約150至260個具無限捲動或演算法推薦功能的平台，包含YouTube、Instagram、TikTok與X等，違規業者將面臨執法處分。",
-          "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/uk-news/2026/dec/10/ofcom-teenagers-verify-age-uk-social-media-ban",
+          "title": "英國16歲以下社媒禁令2027年上路 Ofcom公布四大年齡驗證指引草案",
+          "summary": "英國通訊管理局（Ofcom）10日就16歲以下社群媒體禁令發布業界指引草案，預計2027年5月26日正式生效。草案規定平台須採高度有效年齡驗證，涵蓋附照片證件比對、銀行帳戶查核、數位身分認證與人臉年齡估算四大機制，並明確排除自我申報與家長同意等低效方式。月活躍用戶逾百萬的大型平台須於2027年4月29日前向Ofcom申報，屆時未依規定防堵未滿16歲者開立帳號將面臨執法處分。",
+          "source_name": "Ofcom",
+          "source_url": "https://www.ofcom.org.uk/online-safety/protecting-children/raising-the-age-for-children-to-access-social-media-ofcom-sets-out-practical-industry-guidance-on-age-checks-at-16",
           "published_at": "2026-12-10"
         },
         {
@@ -134,11 +134,11 @@
           "id": "uk-03",
           "is_headline": false,
           "category": "氣候",
-          "title": "極端高溫與乾旱重創農作 英國2026年穀物收成創史上最慘",
-          "summary": "能源與氣候情報小組10日分析顯示，受今夏極端高溫與長期乾旱衝擊，英國今年穀物收成創史上最差紀錄，總產量較十年均值減少6.4%，農業損失估達2.18億至3.22億英鎊；專家警告英國氣候正逐漸不利小麥與大麥等主糧作物生長。",
-          "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
-          "published_at": "2026-12-10"
+          "title": "英格蘭北部發布低溫健康警報 蘇格蘭北部迎降雪考驗脆弱族群",
+          "summary": "英國衛生安全局9日針對英格蘭東北、西北及約克郡與亨伯地區發布低溫健康警報，自10日晚間生效至13日上午。氣象局指出，冷空氣南下將使蘇格蘭北部率先降雪並轉冷，提醒高齡與慢性病等脆弱族群留意保暖與醫療服務需求增加。",
+          "source_name": "ITV News",
+          "source_url": "https://www.itv.com/news/2026-12-09/cold-health-alerts-issued-for-parts-of-the-uk",
+          "published_at": "2026-12-09"
         },
         {
           "id": "uk-04",
@@ -181,12 +181,12 @@
         {
           "id": "de-03",
           "is_headline": false,
-          "category": "經濟",
-          "title": "福斯汽車祭5萬歐元「衝刺獎金」促離職 因應中國車廠競爭",
-          "summary": "德國福斯汽車（Volkswagen）面對中國車廠競爭與電動車需求放緩，9日宣布祭出最高5萬歐元「衝刺獎金」，鼓勵員工於2027年2月底前自願離職。集團目標節省逾30億歐元並於2030年前裁員10萬人，旗下奧迪亦擬裁員1.25萬人。",
-          "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
-          "published_at": "2026-12-09"
+          "category": "能源",
+          "title": "德國聯邦議院通過電網擴建與再生能源修法 新增45項輸電計畫",
+          "summary": "德國聯邦議院10日通過《聯邦需求計畫法》修正案、電網配套與《再生能源法》改革，新增45項超高壓輸電網計畫並優先採架空線路，把北方風電輸往南部工業區。電網商估投資446.5億歐元，並調整小型屋頂太陽能補貼。",
+          "source_name": "Deutscher Bundestag",
+          "source_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energiepolitik-1243970",
+          "published_at": "2026-12-10"
         },
         {
           "id": "de-04",
@@ -211,9 +211,9 @@
           "is_headline": true,
           "category": "國防科技",
           "title": "馬克宏巴黎軍事學院演說 籲歐洲團結投資AI國防與Mistral",
-          "summary": "法國總統馬克宏12月10日在巴黎軍事學院150週年慶典演說時警告，人工智慧正開啟「戰爭第五時代」，徹底重塑現代衝突樣貌。他表示自2017年以來法國國防預算雖已倍增，但面對無人機與AI武器快速擴散，仍須加速推動軍事轉型，同時確保系統維持人類適當控制與國際人道法規範。即將結束兩任任期的馬克宏呼籲歐洲各國切忌各自為政，應共同支持法國AI指標企業Mistral AI作為歐洲公共財，以免在美中科技競逐中落後。",
-          "source_name": "AFP / Arab News",
-          "source_url": "https://www.arabnews.com/world/frances-macron-sees-ai-bringing-new-age-in-warfare-3015940",
+          "summary": "法國總統馬克宏10日在巴黎軍事學院150週年慶典演說時警告，人工智慧與機器人技術正開啟「戰爭第五時代」，徹底重塑戰場決策速度與作戰樣貌。他表示法國過去十年已倍增國防預算並推動無人機與AI轉型，但仍須確保系統維持「人類適當控制」並遵守國際人道法。馬克宏呼籲歐洲各國切忌各自為政，應共同支持法國AI指標企業Mistral AI與主權雲端建設，以免在美中科技競逐中喪失戰略自主。",
+          "source_name": "Élysée",
+          "source_url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
           "published_at": "2026-12-10"
         },
         {
@@ -229,22 +229,22 @@
         {
           "id": "fr-03",
           "is_headline": false,
-          "category": "觀光交通",
-          "title": "法航與Transavia機師空服工會預告耶誕罷工 恐衝擊年底疏運",
-          "summary": "法國航空與旗下廉航Transavia四個機師及空服員協會因不滿2027年預算案擬限縮離職補償免稅額，發出12月17日至26日罷工預告，涵蓋耶誕假期與平安夜。罷工若成行須提前24小時通知，恐影響巴黎及歐洲往返航班。",
-          "source_name": "Airkarma / 法國航空資訊",
-          "source_url": "https://airkarma.fr/en/news/air-france-transavia-strike-17-26-december-2026",
-          "published_at": "2026-12-09"
+          "category": "能源民生",
+          "title": "法國明年元旦起天然氣參考價再漲3.9% 每戶帳單估增12歐元",
+          "summary": "法國能源監管委員會10日公布，繼12月調漲5.8%後，2027年1月1日起天然氣含稅參考價將再升3.9%，由每兆瓦時206.26歐元漲至214.37歐元，估計浮動費率家庭帳單平均增加12歐元，固定合約戶則不受影響。",
+          "source_name": "法國公共服務網 Service Public",
+          "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A19181",
+          "published_at": "2026-12-10"
         },
         {
           "id": "fr-04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "法商液空集團跨海典藏 台灣藝術家郭子豪矽晶圓創作躍上國際",
-          "summary": "全球工業氣體巨擘法國液空集團（Air Liquide）12月宣布典藏台灣當代藝術家郭子豪的矽晶圓畫作《完整的路上》。作品以半導體晶圓為畫布並結合蝕解技法，展現台灣科技材料與法商企業美學的跨界文化對話。",
-          "source_name": "頂尖傳媒",
-          "source_url": "https://www.premiermedia.com.tw/2026121002-2/",
-          "published_at": "2026-12-10"
+          "title": "BWF年終賽首戰逆轉法國頭號種子 周天成旗開得勝",
+          "summary": "世界羽球總會年終總決賽9日在杭州登場，台灣一哥周天成首戰強碰法國頭號種子波波夫（Christo Popov）。周天成首局以10比21讓出後隨即反攻，以21比16、21比13連拿兩局演出逆轉勝，順利搶下小組賽首勝。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612090156.aspx",
+          "published_at": "2026-12-09"
         }
       ]
     },
@@ -258,21 +258,21 @@
           "id": "eu-01",
           "is_headline": true,
           "category": "歐盟政經",
-          "title": "歐盟敲定數位歐元法制架構 盼降低對美支付系統依賴",
-          "summary": "歐盟部長理事會與歐洲議會12月10日就數位歐元及現金保障立法達成協議，為歐洲央行發行數位形式現金掃除關鍵障礙。協議涵蓋電子錢包持有上限、消費者基本免費服務及離線支付功能，商家在開放後須於18個月內接受數位歐元，同時保障各地現金取得管道。歐洲央行計畫於2027年下半年啟動試點，目標2029年上路，期盼藉此建立更具韌性的歐洲支付體系，降低對Visa、萬事達卡等美國系統的依賴。",
-          "source_name": "中央社 CNA / 法新社",
-          "source_url": "https://www.cna.com.tw/news/aopl/202612100237.aspx",
-          "published_at": "2026-12-10"
+          "title": "歐盟公布快速應對貿易戰工具 擬設「緊急開關」反制經濟脅迫",
+          "summary": "歐盟執委會12月9日公布「Diversify EU」貿易防衛方案，擬推出名為「Ready EU」的緊急應變與威懾工具，授權布魯塞爾在面臨外國經濟干預或「迫切且嚴重威脅」時，迅速動用關稅、配額、限制外資與公共採購投標等手段切斷市場准入。方案亦要求針對依賴單一供應國逾50%的鋰電池、半導體、稀土與永久磁鐵等關鍵項目制定多元化計畫，僅需加權多數成員國未反對即可快速啟動，以降低對中國關鍵原料與高科技的依賴。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+          "published_at": "2026-12-09"
         },
         {
           "id": "eu-02",
           "is_headline": false,
-          "category": "民生消費",
-          "title": "歐盟擬對小型包裹課新稅 導入商品數位護照防堵仿冒與危險品",
-          "summary": "面對去年湧入歐盟近60億件小型包裹且多數來自中國，歐盟執委會12月10日提議在既有費用外對小額包裹加徵新稅，並為境內銷售商品導入「數位護照」，強化電商平台把關責任與海關抽驗，防堵不安全及仿冒品流入。",
-          "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/aopl/202612100278.aspx",
-          "published_at": "2026-12-10"
+          "category": "綠色產業",
+          "title": "歐盟禁止向非OECD國家出口電池「黑粉」 留住關鍵原料推動循環經濟",
+          "summary": "歐盟執委會12月9日起正式禁止向非經合組織（OECD）國家出口俗稱「黑粉」的電池回收廢料，藉此落實《巴塞爾公約》有害廢棄物管制，防止環境與健康風險，並將價值約1.5億歐元的關鍵原料留在歐洲境內回收再利用。",
+          "source_name": "European Commission",
+          "source_url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
+          "published_at": "2026-12-09"
         },
         {
           "id": "eu-03",
@@ -306,11 +306,11 @@
           "id": "jp-01",
           "is_headline": true,
           "category": "安保外交",
-          "title": "日本擬修訂非核三原則 研議緊急事態允許引進核武",
-          "summary": "據共同社與每日新聞取得之草案，日本政府研議在今年修訂《國家安全保障戰略》等安保三文件時，調整1967年以來奉行的「非核三原則」，針對「不引進」核武納入例外條款。草案明定，若發生不允許搭載核武美軍艦艇暫時靠港、或軍機潛艦通過領土即無法守護國民與國土的緊急事態，政府將嚴正判斷並向國民說明，同時刪除現行戰略中「今後也不會改變」的表述。不過自民黨內已有強烈反對聲浪，憂心此舉將使不引進原則形同虛設，最終是否納入仍存變數。",
-          "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/aopl/202612100289.aspx",
-          "published_at": "2026-12-10"
+          "title": "日本安保三文件年底修訂在即 自民黨高層對檢討非核三原則態度審慎",
+          "summary": "日本政府計畫於年底前修訂國家安全保障戰略等三項安保文件，執政聯盟夥伴日本維新會已向首相高市早苗遞交相關修訂提案。高市主張檢討「非核三原則」中「不引進」核武的規定，但自民黨安全保障調查會長濱田靖一10日向首相彙報黨內討論進度時直言「門檻可能相當高」，顯示黨內議員仍普遍抱持審慎態度。高市則要求黨內持續協調凝聚共識，後續三原則如何定位將成日本安保政策調整的關鍵焦點。",
+          "source_name": "Nippon.com / Jiji Press",
+          "source_url": "https://www.nippon.com/en/articles/-/58749",
+          "published_at": "2026-12-11"
         },
         {
           "id": "jp-02",
@@ -450,31 +450,31 @@
           "id": "au-01",
           "is_headline": true,
           "category": "數位政策",
-          "title": "澳洲兒少社媒禁令實施週年 當局坦言成效不彰將加強執法",
-          "summary": "澳洲全球首創禁止16歲以下兒少使用社群媒體的禁令12月10日屆滿週年，總理艾班尼斯表示網路霸凌與性騷擾通報已減少，但官方數據顯示禁令實施半年後，兒少持有社媒帳號比例僅從49%降至42%，仍有34%未登入直接使用，整體使用情況變化不大。澳洲電子安全委員辦公室本週已對TikTok未交法規文件開罰36萬4,000澳元，創下首起裁罰紀錄，當局並承諾將對違規科技平台加強執法。",
-          "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/aopl/202612100162.aspx",
+          "title": "澳洲兒少社媒禁令滿週年 霸凌通報下降惟逾八成青少年仍繞道使用",
+          "summary": "澳洲全球首創禁止16歲以下使用社群媒體的禁令12月10日屆滿週年，政府截至6月已移除逾500萬個帳號，澳洲犯罪學研究所調查亦顯示兒少遭網路霸凌比例降至11.7%。然而，研究指出86%受訪青少年上網習慣幾乎未變，不少未成年人透過人臉辨識漏洞或新帳號繞過限制。網路安全專員辦公室9日已對未依法提交文件的TikTok開罰36萬4,000澳元，並持續調查五大平台合規情形，高等法院也將審理Reddit提出的違憲挑戰。",
+          "source_name": "The Guardian Australia",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
           "published_at": "2026-12-10"
         },
         {
           "id": "au-02",
           "is_headline": false,
-          "category": "教育生活",
-          "title": "防偷拍風險 澳洲新南威爾斯州2027學年起公校禁用智慧眼鏡",
-          "summary": "澳洲人口最多的新南威爾斯州9日宣布，2027學年起全面禁止公立學校使用智慧眼鏡，僅醫療或身心障礙個案可申請豁免。州政府表示該裝置具暗中錄影與偷拍風險，攸關師生安全，聯邦政府亦正評估公部門是否跟進禁用。",
-          "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/ait/202612090166.aspx",
-          "published_at": "2026-12-09"
+          "category": "氣候生活",
+          "title": "澳洲東部迎今夏第二波極端熱浪 雪梨氣溫恐創1859年來12月新高紀錄",
+          "summary": "澳洲氣象局警告本週末東部將迎來「異常且危險」的熱浪，受強聖嬰現象與暖海水影響，新南威爾斯、維多利亞及南澳等地氣溫將飆破攝氏40度，昆士蘭柏茲維爾更上看45度，當局呼籲長者與幼兒嚴防熱傷害及野火風險。",
+          "source_name": "The Guardian Australia",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+          "published_at": "2026-12-10"
         },
         {
           "id": "au-03",
           "is_headline": false,
-          "category": "氣候生態",
-          "title": "澳洲河川用水回收邁入最後階段 目標補足450GL環境用水",
-          "summary": "澳洲政府公布「墨累－達令流域計畫」最後階段用水回收安排，預計2026年底已可回收逾400GL，並將透過交易策略再取得最多45GL，力拚2027年底前補足法定450GL環境用水，同時加碼補助社區經濟轉型。",
-          "source_name": "聯合新聞網 UDN",
-          "source_url": "https://river.udn.com/river/story/124359/9926185",
-          "published_at": "2026-12-09"
+          "category": "房市經濟",
+          "title": "稅制調整與高利率夾擊 維多利亞州今年近2.5萬名房東拋售出租房產",
+          "summary": "受澳洲聯邦政府明年7月起調整資本利得稅優惠、升息與土地稅攀升影響，維多利亞州今年1至10月已有約2萬4,600名房東退出租屋市場。房仲指出投資買盤銳減，許多出租屋轉由自住買家接手，進一步壓縮租客選擇空間。",
+          "source_name": "Herald Sun / realestate.com.au",
+          "source_url": "https://www.realestate.com.au/news/melbourne-retiree-landlords-sell-cheltenham-rental-as-tax-rules-bite/",
+          "published_at": "2026-12-10"
         },
         {
           "id": "au-04",

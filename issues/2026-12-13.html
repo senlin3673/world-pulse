@@ -1,0 +1,2690 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>世界脈動 — 第 004 期</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --washi: #F6F3EB;
+  --washi-deep: #EDE8DC;
+  --washi-card: #FAF8F2;
+  --ink: #1E1E1E;
+  --ink-muted: #5E5A52;
+  --indigo: #264653;
+  --indigo-soft: rgba(38, 70, 83, 0.08);
+  --vermilion: #B83B2A;
+  --vermilion-soft: rgba(184, 59, 42, 0.1);
+  --rule: rgba(30, 30, 30, 0.16);
+  --rule-strong: rgba(30, 30, 30, 0.72);
+  --serif: "Noto Serif TC", "Songti TC", "PMingLiU", "Hiragino Mincho ProN", Georgia, serif;
+  --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Hiragino Sans", sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--washi);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--washi);
+  background-image:
+    radial-gradient(rgba(38, 70, 83, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(94, 90, 82, 0.035) 1px, transparent 0),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+  background-size: 32px 32px, 47px 47px, 240px 240px;
+  background-position: 0 0, 14px 19px, 0 0;
+  color: var(--ink);
+}
+
+.paper-sheet {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 36px 56px;
+}
+
+.masthead {
+  position: relative;
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.masthead::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1px;
+  background: var(--rule-strong);
+}
+
+.masthead-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+}
+
+.masthead-meta-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.meta-sep {
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--vermilion);
+  opacity: 0.7;
+}
+
+.masthead-main {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 26px 0 18px;
+}
+
+.masthead-side-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ear-box {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: var(--serif);
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  color: var(--indigo);
+  border-left: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+  padding: 4px 8px;
+  line-height: 1.4;
+  user-select: none;
+}
+
+.masthead-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.masthead-title-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.publication-name {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(2.5rem, 5.2vw, 4rem);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.hanko-seal {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  transform: rotate(-3deg);
+  filter: drop-shadow(0 1px 1px rgba(184, 59, 42, 0.14));
+}
+
+.publication-tagline {
+  margin-top: 14px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(0.95rem, 1.4vw, 1.125rem);
+  letter-spacing: 0.14em;
+  color: var(--ink-muted);
+}
+
+.masthead-side-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.issue-stamp-box {
+  text-align: right;
+  font-family: var(--serif);
+  color: var(--ink-muted);
+  border-left: 1px solid var(--rule);
+  padding-left: 16px;
+}
+
+.issue-stamp-num {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--indigo);
+}
+
+.issue-stamp-date {
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  margin-top: 2px;
+}
+
+.compass-section {
+  margin-top: 30px;
+  padding: 28px 0 32px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.compass-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 430px) 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.compass-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.compass-svg {
+  width: 100%;
+  max-width: 410px;
+  height: auto;
+  overflow: visible;
+  user-select: none;
+}
+
+.compass-needle-group {
+  transform-origin: 210px 210px;
+  transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.compass-node {
+  cursor: pointer;
+  outline: none;
+}
+
+.compass-node-disc {
+  fill: var(--washi-card);
+  stroke: var(--indigo);
+  stroke-width: 1.25;
+  transition: fill 0.28s ease, stroke 0.28s ease, stroke-width 0.28s ease;
+}
+
+.compass-node:hover .compass-node-disc,
+.compass-node:focus-visible .compass-node-disc {
+  fill: var(--washi-deep);
+  stroke: var(--vermilion);
+  stroke-width: 1.6;
+}
+
+.compass-node.is-active .compass-node-disc {
+  fill: var(--indigo);
+  stroke: var(--vermilion);
+  stroke-width: 1.8;
+}
+
+.compass-node-label {
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 600;
+  fill: var(--ink);
+  letter-spacing: 0.04em;
+  transition: fill 0.28s ease;
+  pointer-events: none;
+}
+
+.compass-node.is-active .compass-node-label {
+  fill: #F6F3EB;
+}
+
+.compass-node-kanji {
+  font-family: var(--serif);
+  font-size: 9.5px;
+  font-weight: 600;
+  fill: var(--ink-muted);
+  transition: fill 0.28s ease;
+  pointer-events: none;
+}
+
+.compass-node.is-active .compass-node-kanji {
+  fill: rgba(246, 243, 235, 0.85);
+}
+
+.compass-node-pulse {
+  fill: none;
+  stroke: var(--vermilion);
+  stroke-width: 1.4;
+  opacity: 0;
+  pointer-events: none;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.compass-node.is-pulsing .compass-node-pulse-1 {
+  animation: compassRipple 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.compass-node.is-pulsing .compass-node-pulse-2 {
+  animation: compassRipple 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards;
+}
+
+.compass-node.is-active .compass-node-halo {
+  opacity: 0.55;
+}
+
+.compass-node-halo {
+  fill: none;
+  stroke: var(--vermilion);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+@keyframes compassRipple {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.95);
+    opacity: 0;
+  }
+}
+
+.center-medallion-kanji {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 700;
+  fill: var(--vermilion);
+}
+
+.center-medallion-city {
+  font-family: var(--serif);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  fill: var(--indigo);
+}
+
+.center-medallion-time {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  fill: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.region-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.region-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rule);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.25s ease, padding-left 0.25s ease;
+  font-family: inherit;
+}
+
+.region-card:nth-child(odd) {
+  border-right: 1px solid var(--rule);
+}
+
+.region-card:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+.region-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: transparent;
+  transition: background-color 0.25s ease;
+}
+
+.region-card:hover {
+  background-color: rgba(38, 70, 83, 0.045);
+}
+
+.region-card:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: -2px;
+}
+
+.region-card.is-active {
+  background-color: var(--indigo-soft);
+  padding-left: 18px;
+}
+
+.region-card.is-active::before {
+  background: var(--vermilion);
+}
+
+.region-card-place {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.region-card-name {
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.region-card.is-active .region-card-name {
+  color: var(--indigo);
+}
+
+.region-card-city {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.region-card-clock-wrap {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+}
+
+.region-card-time {
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.region-card-phase {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  font-family: var(--serif);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--indigo);
+  background: var(--washi-card);
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.region-card.is-active .region-card-phase {
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+  color: var(--washi);
+}
+
+.lead-banner {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 18px;
+  background: var(--washi-card);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--vermilion);
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  color: inherit;
+  transition: background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.lead-banner:hover {
+  background: var(--washi-deep);
+  border-color: rgba(38, 70, 83, 0.35);
+}
+
+.lead-banner-badge {
+  flex-shrink: 0;
+  font-family: var(--serif);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--vermilion);
+  border: 1px solid rgba(184, 59, 42, 0.45);
+  padding: 2px 8px;
+}
+
+.lead-banner-title {
+  font-family: var(--serif);
+  font-size: 0.96875rem;
+  font-weight: 600;
+  color: var(--ink);
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lead-banner-meta {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.08em;
+}
+
+.edition-section {
+  margin-top: 34px;
+}
+
+.edition-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--indigo);
+  margin-bottom: 28px;
+}
+
+.edition-heading-group {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.edition-region-title {
+  font-family: var(--serif);
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.edition-city-sub {
+  font-family: var(--serif);
+  font-size: 0.9375rem;
+  letter-spacing: 0.16em;
+  color: var(--indigo);
+}
+
+.edition-live-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.edition-phase-pill {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--vermilion);
+  border: 1px solid rgba(184, 59, 42, 0.38);
+  padding: 1px 8px;
+  font-size: 0.8125rem;
+}
+
+.edition-board {
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.edition-board.is-switching {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.headline-spread {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 24px;
+  padding: 28px 28px 26px 20px;
+  background: var(--washi-card);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--ink);
+  cursor: pointer;
+  transition: background-color 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+  margin-bottom: 28px;
+}
+
+.headline-spread:hover {
+  background: #FDFBF7;
+  border-color: rgba(38, 70, 83, 0.42);
+  box-shadow: 0 8px 24px rgba(30, 30, 30, 0.05);
+}
+
+.headline-spread:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: 2px;
+}
+
+.headline-vertical-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-right: 1px solid var(--rule);
+  padding-right: 16px;
+}
+
+.headline-stamp {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: var(--serif);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: var(--washi);
+  background: var(--vermilion);
+  padding: 8px 5px;
+}
+
+.headline-vertical-cat {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: var(--serif);
+  font-size: 0.75rem;
+  letter-spacing: 0.24em;
+  color: var(--indigo);
+  margin-top: 14px;
+}
+
+.headline-vertical-cat.is-taiwan {
+  color: var(--vermilion);
+  border-left: 1.5px solid rgba(184, 59, 42, 0.45);
+  padding-left: 3px;
+}
+
+.headline-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.headline-top-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+
+.cat-tag {
+  color: var(--indigo);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.cat-tag.is-taiwan {
+  color: var(--vermilion);
+  border: 1px solid rgba(184, 59, 42, 0.45);
+  background: rgba(184, 59, 42, 0.045);
+  padding: 1px 7px 1px 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  line-height: 1.45;
+}
+
+.cat-tag.is-taiwan::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--vermilion);
+  flex-shrink: 0;
+}
+
+.headline-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin-bottom: 16px;
+  transition: color 0.2s ease;
+}
+
+.headline-spread:hover .headline-title {
+  color: var(--indigo);
+}
+
+.headline-summary {
+  font-size: 1rem;
+  line-height: 1.92;
+  color: #2B2A27;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.article-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+}
+
+.article-source {
+  letter-spacing: 0.06em;
+}
+
+.article-arrow {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  color: var(--indigo);
+  transition: transform 0.22s ease, color 0.22s ease;
+}
+
+.headline-spread:hover .article-arrow,
+.news-card:hover .article-arrow {
+  transform: translateX(4px);
+  color: var(--vermilion);
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--rule);
+  border-left: 1px solid var(--rule);
+}
+
+.news-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 24px 20px;
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.22s ease;
+}
+
+.news-card:hover {
+  background: var(--washi-card);
+}
+
+.news-card:focus-visible {
+  outline: 2px solid var(--indigo);
+  outline-offset: -2px;
+}
+
+.news-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+
+.news-card-title {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  margin-bottom: 12px;
+  transition: color 0.2s ease;
+}
+
+.news-card:hover .news-card-title {
+  color: var(--indigo);
+}
+
+.news-card-summary {
+  font-size: 0.9125rem;
+  line-height: 1.85;
+  color: var(--ink-muted);
+  text-align: justify;
+  margin-bottom: 18px;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.colophon {
+  position: relative;
+  margin-top: 56px;
+  padding-top: 26px;
+  border-top: 2px solid var(--ink);
+}
+
+.colophon::before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 4px;
+  height: 1px;
+  background: var(--rule-strong);
+}
+
+.colophon-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.colophon-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.colophon-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: 1.25rem;
+  letter-spacing: 0.22em;
+  color: var(--ink);
+}
+
+.colophon-tagline {
+  font-family: var(--serif);
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.colophon-meta {
+  text-align: right;
+  font-size: 0.78125rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  line-height: 1.8;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(24, 23, 20, 0.56);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.26s ease, visibility 0.26s ease;
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background-color: var(--washi);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+  border: 1px solid rgba(30, 30, 30, 0.28);
+  border-top: 4px solid var(--indigo);
+  box-shadow: 0 24px 60px rgba(15, 14, 12, 0.28);
+  padding: 36px 40px 32px;
+  transform: translateY(14px) scale(0.985);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-backdrop.is-open .modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--rule);
+  background: var(--washi-card);
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.modal-close:hover {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: var(--washi);
+}
+
+.modal-kicker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+  padding-right: 40px;
+}
+
+.modal-region-badge {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--washi);
+  background: var(--indigo);
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+}
+
+.modal-headline-badge {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--vermilion);
+  border: 1px solid rgba(184, 59, 42, 0.48);
+  padding: 1px 8px;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+}
+
+.modal-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(1.375rem, 2.4vw, 1.75rem);
+  line-height: 1.48;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 22px;
+}
+
+.modal-body {
+  font-size: 1.03125rem;
+  line-height: 2;
+  color: #242320;
+  text-align: justify;
+  margin-bottom: 28px;
+}
+
+.modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+}
+
+.modal-source-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+}
+
+.modal-source-name {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.modal-source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: var(--indigo);
+  color: var(--washi);
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  transition: background-color 0.2s ease;
+}
+
+.modal-source-link:hover {
+  background: var(--vermilion);
+}
+
+.archive-trigger {
+  font-family: var(--serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--indigo);
+  background: transparent;
+  border: 1px solid rgba(38, 70, 83, 0.36);
+  padding: 3px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.archive-trigger:hover {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: var(--washi);
+}
+
+.archive-trigger:focus-visible {
+  outline: 2px solid var(--vermilion);
+  outline-offset: 2px;
+}
+
+.colophon-archive-row {
+  margin-top: 8px;
+}
+
+.archive-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  margin-top: 6px;
+}
+
+.archive-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 12px;
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.archive-item:last-child {
+  border-bottom: none;
+}
+
+.archive-item:hover {
+  background: var(--washi-card);
+  padding-left: 16px;
+}
+
+.archive-item-date {
+  display: flex;
+  flex-direction: column;
+  min-width: 112px;
+}
+
+.archive-item-num {
+  font-family: var(--serif);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--indigo);
+}
+
+.archive-item-iso {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.archive-item-main {
+  min-width: 0;
+}
+
+.archive-item-title {
+  font-family: var(--serif);
+  font-size: 0.96875rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.archive-item-stats {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.08em;
+  margin-top: 2px;
+}
+
+.archive-item-tag {
+  font-family: var(--serif);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--vermilion);
+  border: 1px solid rgba(184, 59, 42, 0.45);
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+.archive-item-arrow {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  color: var(--indigo);
+}
+
+@media (max-width: 960px) {
+  .paper-sheet {
+    padding: 20px 22px 44px;
+  }
+
+  .masthead-main {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 20px 0 14px;
+  }
+
+  .masthead-side-left,
+  .masthead-side-right {
+    display: none;
+  }
+
+  .compass-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .compass-svg {
+    max-width: 340px;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .paper-sheet {
+    padding: 16px 14px 40px;
+  }
+
+  .masthead-meta {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    gap: 8px;
+  }
+
+  .masthead-meta-group {
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .masthead-title-row {
+    gap: 12px;
+  }
+
+  .hanko-seal {
+    width: 36px;
+    height: 36px;
+  }
+
+  .publication-tagline {
+    font-size: 0.875rem;
+    letter-spacing: 0.08em;
+  }
+
+  .compass-section {
+    margin-top: 20px;
+    padding: 18px 0 24px;
+  }
+
+  .compass-svg {
+    max-width: 310px;
+  }
+
+  .region-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    gap: 4px 6px;
+    padding: 10px 10px 10px 12px;
+  }
+
+  .region-card.is-active {
+    padding-left: 14px;
+  }
+
+  .region-card-place {
+    display: contents;
+  }
+
+  .region-card-name {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+  }
+
+  .region-card-city {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    margin-top: 0;
+  }
+
+  .region-card-clock-wrap {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+  }
+
+  .region-card-time {
+    font-size: 0.8125rem;
+    letter-spacing: 0.02em;
+  }
+
+  .region-card-phase {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    width: 24px;
+    height: 24px;
+    font-size: 0.75rem;
+  }
+
+  .lead-banner {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  .lead-banner-meta {
+    display: none;
+  }
+
+  .edition-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .headline-spread {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px 18px;
+  }
+
+  .headline-vertical-rail {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 12px;
+    border-right: none;
+    border-bottom: 1px solid var(--rule);
+    padding-right: 0;
+    padding-bottom: 12px;
+  }
+
+  .headline-stamp,
+  .headline-vertical-cat {
+    writing-mode: horizontal-tb;
+    margin-top: 0;
+  }
+
+  .headline-stamp {
+    padding: 2px 10px;
+  }
+
+  .news-grid,
+  .news-grid.cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .news-card {
+    padding: 20px 16px;
+  }
+
+  .colophon-meta {
+    text-align: left;
+  }
+
+  .modal-backdrop {
+    padding: 12px;
+  }
+
+  .modal-dialog {
+    padding: 26px 20px 24px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="paper-sheet">
+  <header class="masthead">
+    <div class="masthead-meta">
+      <div class="masthead-meta-group">
+        <span id="meta-issue-number">第 001 期</span>
+        <span class="meta-sep" aria-hidden="true"></span>
+        <span id="meta-issue-date">二〇二六年十二月九日</span>
+      </div>
+      <div class="masthead-meta-group">
+        <button type="button" class="archive-trigger" id="archive-trigger">往期日報</button>
+      </div>
+    </div>
+
+    <div class="masthead-main">
+      <div class="masthead-side-left">
+        <div class="ear-box" aria-hidden="true">世界時區版</div>
+      </div>
+
+      <div class="masthead-center">
+        <div class="masthead-title-row">
+          <h1 class="publication-name" id="publication-title">世界脈動</h1>
+          <svg class="hanko-seal" viewBox="0 0 64 64" role="img" aria-label="脈動印章">
+            <rect x="4" y="4" width="56" height="56" rx="5" fill="none" stroke="#B83B2A" stroke-width="3.2"/>
+            <rect x="9" y="9" width="46" height="46" rx="2.5" fill="none" stroke="#B83B2A" stroke-width="1"/>
+            <text x="42" y="33" text-anchor="middle" dominant-baseline="central" font-family="'Noto Serif TC', serif" font-weight="900" font-size="22" fill="#B83B2A">脈</text>
+            <text x="22" y="33" text-anchor="middle" dominant-baseline="central" font-family="'Noto Serif TC', serif" font-weight="900" font-size="22" fill="#B83B2A">動</text>
+          </svg>
+        </div>
+        <p class="publication-tagline" id="publication-tagline">在每個時區的晨昏裡，靜靜閱讀世界與日常。</p>
+      </div>
+
+      <div class="masthead-side-right">
+        <div class="issue-stamp-box">
+          <div class="issue-stamp-num" id="stamp-issue-number">第 001 期</div>
+          <div class="issue-stamp-date" id="stamp-issue-date">二〇二六年十二月九日</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="compass-section" aria-label="世界時區羅盤">
+      <div class="compass-layout">
+        <div class="compass-stage">
+          <svg class="compass-svg" viewBox="0 0 420 420" role="group" aria-label="世界時區羅盤">
+            <defs>
+              <radialGradient id="dialGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FAF8F2"/>
+                <stop offset="82%" stop-color="#F6F3EB"/>
+                <stop offset="100%" stop-color="#EAE4D6"/>
+              </radialGradient>
+            </defs>
+            <circle cx="210" cy="210" r="196" fill="url(#dialGrad)" stroke="#1E1E1E" stroke-width="1.4" stroke-opacity="0.72"/>
+            <circle cx="210" cy="210" r="190" fill="none" stroke="#1E1E1E" stroke-width="0.6" stroke-opacity="0.32"/>
+            <circle cx="210" cy="210" r="148" fill="none" stroke="#264653" stroke-width="0.75" stroke-dasharray="2 4" stroke-opacity="0.42"/>
+            <circle cx="210" cy="210" r="112" fill="none" stroke="#1E1E1E" stroke-width="0.6" stroke-opacity="0.18"/>
+            <line x1="210" y1="30" x2="210" y2="390" stroke="#264653" stroke-width="0.5" stroke-opacity="0.14"/>
+            <line x1="30" y1="210" x2="390" y2="210" stroke="#264653" stroke-width="0.5" stroke-opacity="0.14"/>
+            <g id="compass-ticks" aria-hidden="true"></g>
+            <g id="compass-needle" class="compass-needle-group" aria-hidden="true">
+              <polygon points="210,88 213.6,210 210,276 206.4,210" fill="#B83B2A"/>
+              <polygon points="210,88 213.6,210 210,210" fill="#9A2D1F"/>
+              <circle cx="210" cy="278" r="4.2" fill="#F6F3EB" stroke="#B83B2A" stroke-width="1.5"/>
+            </g>
+            <g id="compass-center">
+              <circle cx="210" cy="210" r="54" fill="#FAF8F2" stroke="#264653" stroke-width="1.4"/>
+              <circle cx="210" cy="210" r="49" fill="none" stroke="#1E1E1E" stroke-width="0.6" stroke-opacity="0.22"/>
+              <text id="center-kanji" class="center-medallion-kanji" x="210" y="191" text-anchor="middle" dominant-baseline="central">晝</text>
+              <text id="center-city" class="center-medallion-city" x="210" y="216" text-anchor="middle" dominant-baseline="central">格林威治</text>
+              <text id="center-time" class="center-medallion-time" x="210" y="234" text-anchor="middle" dominant-baseline="central">00:00:00</text>
+            </g>
+            <g id="compass-nodes"></g>
+          </svg>
+        </div>
+
+        <div class="region-panel" id="region-panel" role="tablist" aria-label="時區版面"></div>
+      </div>
+
+      <button type="button" class="lead-banner" id="lead-banner">
+        <span class="lead-banner-badge">本期焦點</span>
+        <span class="lead-banner-title" id="lead-banner-title"></span>
+        <span class="lead-banner-meta" id="lead-banner-meta"></span>
+      </button>
+    </section>
+
+    <section class="edition-section" aria-live="polite">
+      <div class="edition-header">
+        <div class="edition-heading-group">
+          <h2 class="edition-region-title" id="edition-region-title">世界</h2>
+          <span class="edition-city-sub" id="edition-city-sub">格林威治</span>
+        </div>
+        <div class="edition-live-meta">
+          <span class="edition-phase-pill" id="edition-phase">晝</span>
+          <span id="edition-clock">00:00:00</span>
+          <span id="edition-tz">UTC</span>
+        </div>
+      </div>
+
+      <div class="edition-board" id="edition-board"></div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-grid">
+      <div class="colophon-brand">
+        <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="4" y="4" width="56" height="56" rx="5" fill="none" stroke="#B83B2A" stroke-width="3.2"/>
+          <text x="42" y="33" text-anchor="middle" dominant-baseline="central" font-family="'Noto Serif TC', serif" font-weight="900" font-size="22" fill="#B83B2A">脈</text>
+          <text x="22" y="33" text-anchor="middle" dominant-baseline="central" font-family="'Noto Serif TC', serif" font-weight="900" font-size="22" fill="#B83B2A">動</text>
+        </svg>
+        <div>
+          <div class="colophon-title" id="footer-title">世界脈動</div>
+          <div class="colophon-tagline" id="footer-tagline">在每個時區的晨昏裡，靜靜閱讀世界與日常。</div>
+        </div>
+      </div>
+      <div class="colophon-meta">
+        <div id="footer-issue">第 001 期 · 二〇二六年十二月九日</div>
+        <div id="footer-regions"></div>
+        <div class="colophon-archive-row">
+          <button type="button" class="archive-trigger" id="footer-archive-trigger">往期彙編</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <article class="modal-dialog" id="modal-dialog">
+    <button type="button" class="modal-close" id="modal-close" aria-label="關閉">&times;</button>
+    <div class="modal-kicker" id="modal-kicker"></div>
+    <h3 class="modal-title" id="modal-title"></h3>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-footer">
+      <div class="modal-source-info">
+        <span class="modal-source-name" id="modal-source-name"></span>
+        <span id="modal-published-at"></span>
+      </div>
+      <a class="modal-source-link" id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer">
+        <span>原文出處</span>
+        <span aria-hidden="true">&#8599;</span>
+      </a>
+    </div>
+  </article>
+</div>
+
+<div class="modal-backdrop" id="archive-modal" role="dialog" aria-modal="true" aria-labelledby="archive-modal-title" aria-hidden="true">
+  <section class="modal-dialog" id="archive-modal-dialog">
+    <button type="button" class="modal-close" id="archive-modal-close" aria-label="關閉">&times;</button>
+    <div class="modal-kicker">
+      <span class="modal-region-badge">世界脈動</span>
+      <span class="cat-tag">歷期刊號存檔</span>
+    </div>
+    <h3 class="modal-title" id="archive-modal-title">往期日報</h3>
+    <div class="archive-list" id="archive-list"></div>
+  </section>
+</div>
+
+<script id="issue-data" type="application/json">
+{
+  "publication": {
+    "title": "世界脈動",
+    "tagline": "在每個時區的晨昏裡，靜靜閱讀世界與日常。",
+    "issue_number": "第 004 期",
+    "issue_date": "2026-12-13",
+    "issue_date_display": "二〇二六年十二月十三日"
+  },
+  "lead_article_id": "global-01",
+  "regions": [
+    {
+      "region": "global",
+      "region_label": "世界",
+      "city_label": "格林威治",
+      "timezone": "UTC",
+      "articles": [
+        {
+          "title": "加拿大與印度達成自由貿易協議 擬取消逾九成五關稅",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+          "published_at": "2026-12-12",
+          "category": "國際經貿",
+          "is_headline": true,
+          "summary": "加拿大與印度週六結束自由貿易談判，同意削減或取消超過95%雙邊貿易關稅，預計明年正式簽署協議。兩國兩年前曾因外交爭端互逐外交官，如今關係戲劇性回暖。加拿大總理卡尼與印度總理莫迪均強調，面對美國關稅壓力與大國博弈，中等強國須加強合作以維持戰略自主。雙方並簽署12項涵蓋能源、國防與安全合作協議，目標在2030年前將雙邊貿易額倍增至700億加元，為兩國企業開拓龐大新興市場。"
+        },
+        {
+          "title": "罕見熱帶氣旋「卡尼」登陸馬爾地夫 南部環礁幸無重大災情",
+          "source": "AP News",
+          "url": "https://apnews.com/article/maldives-cyclone-kaani-landfall-disaster-d65f674e02353695088a97bb53ba0dd3",
+          "published_at": "2026-12-11",
+          "category": "氣候生活",
+          "is_headline": false,
+          "summary": "熱帶氣旋「卡尼」（Kaani）週五罕見登陸印度洋島國馬爾地夫南部環礁，帶來強風與豪雨。當地災防單位表示，目前這座以觀光聞名的群島國家尚未傳出重大人員傷亡或設施毀損，相關部門仍持續監測海象與後續天氣變化，確保居民與旅客安全。"
+        },
+        {
+          "title": "塞爾維亞炸藥廠發生連環大爆炸 至少11死、逾1770人受傷",
+          "source": "AP News",
+          "url": "https://apnews.com/article/serbia-explosion-armas-fabrica-baric-331d5e2b88cd4cf1e2fd73f52c8865cb",
+          "published_at": "2026-12-12",
+          "category": "國際突發",
+          "is_headline": false,
+          "summary": "塞爾維亞首都貝爾格勒近郊一座炸藥廠週六發生劇烈連環爆炸，整座廠房幾乎被夷為平地，造成至少11人死亡、超過1,770人受傷。強大衝擊波震碎鄰近社區大批民宅門窗，當局已緊急疏散周邊居民並展開搜救，事故原因仍在調查中。"
+        },
+        {
+          "title": "中國珠海航展秀無人機與機器兵 專家：台海若衝突成攻防焦點",
+          "source": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/acn/202612110156.aspx",
+          "published_at": "2026-12-11",
+          "category": "台灣連結",
+          "is_headline": false,
+          "summary": "中國在珠海航展展出多款新型無人機、機器兵及雷射與微波反無人機系統，美國五角大廈亦派官員到場觀察。分析指出，俄烏戰場證明昂貴飛彈難敵廉價無人機，未來台海若發生衝突，台灣與美軍勢必運用無人機阻滯共軍攻勢，反制能力成關鍵。"
+        }
+      ]
+    },
+    {
+      "region": "us",
+      "region_label": "美國",
+      "city_label": "紐約",
+      "timezone": "America/New_York",
+      "articles": [
+        {
+          "title": "川普簽署臨時撥款法案 避免美國聯邦政府停擺、經費延至明年3月",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+          "published_at": "2026-12-12",
+          "category": "美國政治",
+          "is_headline": true,
+          "summary": "美國總統川普週六簽署短期撥款法案，成功避免聯邦政府陷入停擺危機，並將多數聯邦機構的運作經費延長至明年3月19日。參議院週五深夜趕在午夜期限前通過該法案，同時為退伍軍人事務部、軍事建設及立法部門提供全年度預算。由於民主黨在11月期中選舉奪回參眾兩院多數席次，明年1月新國會就任後，兩黨勢必將在明年3月的新期限前，就國防預算與對伊朗軍事行動限制等議題展開新一輪激烈攻防。"
+        },
+        {
+          "title": "科羅拉多河水資源危機未解 美西主要城市率先擴大節水減量",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/cities-are-stepping-up-as-a-long-term-solution-to-the-colorado-river-crisis-remains-murky",
+          "published_at": "2026-12-12",
+          "category": "氣候生活",
+          "is_headline": false,
+          "summary": "受氣候變遷與長期乾旱影響，供應美西逾四千萬人用水的科羅拉多河水位持續告急。由於各州未能達成長期分水協議，南加州大都會水局本週表決通過，未來兩年將承擔加州逾九成減水配額，圖森市與拉斯維加斯也同步推動儲水與深水取水口工程。"
+        },
+        {
+          "title": "全美多州政府系統遭網攻 美國社安局緊急切斷部分州政府連線",
+          "source": "AP News",
+          "url": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+          "published_at": "2026-12-12",
+          "category": "科技民生",
+          "is_headline": false,
+          "summary": "近期全美至少17個州的失業保險與政府支付系統接連遭到網路攻擊，馬里蘭州長更為此宣布進入緊急狀態。為防止敏感資料外洩，美國社會安全局（SSA）週六宣布暫時切斷與部分州失業保險計畫的電腦連線，聯邦與州政府正聯手搶修並追查駭客來源。"
+        },
+        {
+          "title": "蕭副總統：台灣受惠對等關稅優惠 美國訂單正從他國轉回台灣",
+          "source": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aipl/202612120134.aspx",
+          "published_at": "2026-12-12",
+          "category": "台灣連結",
+          "is_headline": false,
+          "summary": "副總統蕭美琴週六出席活動時指出，台灣團隊近年持續與美方進行貿易談判，歷經對等貿易談判及301條款調查，皆為台灣爭取到相對有利的關稅待遇。近期台灣傳統產業與各領域受惠於關稅優惠，已有許多美國訂單開始從其他國家轉回台灣。"
+        }
+      ]
+    },
+    {
+      "region": "uk",
+      "region_label": "英國",
+      "city_label": "倫敦",
+      "timezone": "Europe/London",
+      "articles": [
+        {
+          "title": "厄利垂亞拒收遣返移民 英國祭出全面旅遊簽證禁令",
+          "summary": "英國內政部十一日宣布，因東非國家厄利垂亞拒絕接收遭駁回的庇護申請者，即日起全面暫停核發厄利垂亞公民赴英旅遊、探親及商務簽證，成為首個遭英國實施全面簽證懲罰的國家。內政大臣馬穆德強調，此舉是對各國的明確警告，若不配合遣返非法居留者與罪犯，將失去入境英國的權利。厄利垂亞新聞部長梅斯克爾則譴責英方政策，指責英國過去對逃避兵役者自動給予庇護才導致偷渡潮，雙方就移民遣返問題陷入外交僵局。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+          "published_at": "2026-12-11",
+          "category": "政治外交",
+          "is_headline": true
+        },
+        {
+          "title": "劍橋郡近十二歲沼澤山雀 創下英國最長壽紀錄",
+          "summary": "英國劍橋郡蒙克斯伍德國家自然保護區一隻雄性沼澤山雀，近日被確認已近十二歲高齡，打破英國過去百年來八百七十萬隻環誌山雀的最長壽紀錄。該鳥歷經十任配偶並繁衍多達七十隻雛鳥，展現驚人的環境適應與生存韌性。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+          "published_at": "2026-12-11",
+          "category": "生態生活",
+          "is_headline": false
+        },
+        {
+          "title": "英國駕駛考官工會宣布十二月十七日罷工 路考恐受影響",
+          "summary": "英國政府發布交通公告指出，隸屬公共及商業服務工會的駕駛考官將於十二月十七日發起單日罷工，並自十八日起實施拒絕加班等工業行動。全英各地駕照路考預約皆可能受到影響，當局將視情況提前通知應考民眾。",
+          "source": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/driving-examiner-strike-17-december-2026",
+          "published_at": "2026-12-11",
+          "category": "交通民生",
+          "is_headline": false
+        },
+        {
+          "title": "英國會商貿委會主席專訪：英歐須一致應對中國衝擊2.0",
+          "summary": "英國國會商貿委員會主席伯恩十二日接受中央社專訪表示，面對中國在電動車、人工智慧與再生能源等領域的過度補貼與「中國衝擊2.0」，英國與歐盟必須加強協調貿易防衛機制，並制訂明確的經濟安全戰略以反制不公平競爭。",
+          "source": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612120081.aspx",
+          "published_at": "2026-12-12",
+          "category": "台灣連結",
+          "is_headline": false
+        }
+      ]
+    },
+    {
+      "region": "de",
+      "region_label": "德國",
+      "city_label": "柏林",
+      "timezone": "Europe/Berlin",
+      "articles": [
+        {
+          "title": "極右翼AfD首度執掌德國邦政府 梅爾茨政治防火牆面臨考驗",
+          "summary": "德國極右翼政黨「德國另類選擇黨」（AfD）成員西格蒙德近日在薩克森-安哈特邦議會宣誓就職，成為二戰後德國首位極右翼邦長，引發全國政壇震盪。由於西格蒙德獲得比該黨席次多出五票的秘密投票支持，外界質疑執政黨基民盟（CDU）內部有議員違背不與極右翼合作的「防火牆」原則。總理梅爾茨雖發表全國談話安撫民心並揚言開除涉事黨員，但基民盟與社民黨的聯合執政已面臨嚴重考驗，德國自由民主體制正面臨歷史性轉折。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/11/afd-germany-election-win-friedrich-merz-ulrich-siegmund",
+          "published_at": "2026-12-11",
+          "category": "政治",
+          "is_headline": true
+        },
+        {
+          "title": "德國聯邦議院通過住宅補貼修法 簡化審查並節省聯邦預算",
+          "summary": "德國聯邦議院十一日表決通過聯邦政府提出的《住宅補貼法》修訂案，未來將擴大採用所得稅法中的定額扣除標準計算收入，以減輕地方政府行政負擔。此項改革預計於二零二七及二零二八年分別為聯邦預算節省約十一億及十四億歐元。",
+          "source": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
+          "published_at": "2026-12-11",
+          "category": "民生經濟",
+          "is_headline": false
+        },
+        {
+          "title": "二零二六德國聖誕市集台北登場 德商奧迪連四年參展",
+          "summary": "由德國經濟辦事處主辦的「二零二六德國聖誕市集」十二月十一日至十三日在台北圓山花博公園舉行，讓台灣民眾體驗道地德國節慶文化。台灣奧迪連續第四年共襄盛舉，現場展出全新世代車款並規劃互動體驗，展現台德經貿與生活交流。",
+          "source": "樂聯網",
+          "url": "https://leho.com.tw/archives/450355",
+          "published_at": "2026-12-11",
+          "category": "台灣連結",
+          "is_headline": false
+        }
+      ]
+    },
+    {
+      "region": "fr",
+      "region_label": "法國",
+      "city_label": "巴黎",
+      "timezone": "Europe/Paris",
+      "articles": [
+        {
+          "title": "馬克宏赴瓜德羅普視察並紀念軍校150週年",
+          "summary": "法國總統馬克宏於十二月十三日展開海外省瓜德羅普視察行程，聚焦當地公共服務、民生建設與海外領土發展。此前，馬克宏亦於十日出席巴黎軍事學校一百五十週年紀念活動，強調國防戰略與軍事教育傳承；此外，法國政府近期也對巴黎聖母院新彩繪玻璃落成、巴黎造幣廠參訪與核能政策委員會召開等議題持續推進，展現年末內政與國防並重的施政節奏，並持續關注海外省經濟與社會穩定。",
+          "source": "Élysée",
+          "url": "https://www.elysee.fr/toutes-les-actualites",
+          "published_at": "2026-12-13",
+          "category": "政治",
+          "is_headline": true
+        },
+        {
+          "title": "阿諾家族入主巴黎FC快速崛起挑戰法甲版圖",
+          "summary": "法國精品巨頭阿諾家族入主巴黎足球會（Paris FC）後，球隊在法甲聯賽排名迅速攀升，展現強勁競爭力。十二日巴黎德比戰雖由巴黎聖日耳曼以二比零勝出，但巴黎FC的崛起已為法國足壇與巴黎體育文化注入全新氣象。",
+          "source": "Le Monde",
+          "url": "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html",
+          "published_at": "2026-12-12",
+          "category": "藝文",
+          "is_headline": false
+        },
+        {
+          "title": "法國奧塞美術館VR鉅作登台重現1874印象派誕生",
+          "summary": "時藝多媒體引進法國巴黎奧塞美術館等團隊打造的VR沉浸體驗《1874那一夜：印象派在巴黎》，於台北松山文創園區展出，並與十二日開幕的《現代藝術百年》雙展聯動，帶領台灣觀眾穿越百年前的巴黎藝術現場。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/postwrite/chi/452738",
+          "published_at": "2026-12-11",
+          "category": "台灣連結",
+          "is_headline": false
+        }
+      ]
+    },
+    {
+      "region": "eu",
+      "region_label": "歐洲",
+      "city_label": "布魯塞爾",
+      "timezone": "Europe/Brussels",
+      "articles": [
+        {
+          "title": "比利時五黨聯合政府預算談判破局 總理德韋弗請辭",
+          "summary": "比利時總理德韋弗（Bart De Wever）因五黨聯合政府歷經數月協商仍無法就二零二九年前削減一百億歐元支出的緊縮預算達成協議，於十二日向國王菲利普遞交辭呈，國王已准辭並指示其暫代看守內閣處理日常政務。比利時目前赤字超過國內生產毛額百分之五，聯盟內部對削減醫療支出、調升增值稅與向高收入者課稅立場分歧，且緊縮計畫已引發全國多次罷工與示威，政局恐面臨重組或提前大選。",
+          "source": "The Guardian Europe",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "published_at": "2026-12-12",
+          "category": "政治",
+          "is_headline": true
+        },
+        {
+          "title": "塞爾維亞炸藥廠連環爆炸釀11死逾1770傷 全國哀悼三天",
+          "summary": "塞爾維亞貝爾格勒西南方巴里奇鎮一處國防工業炸藥廠於十二日凌晨發生連環劇烈爆炸，造成至少十一人死亡、超過一千七百七十人受傷，當地幾乎所有民宅受損並緊急撤離。塞爾維亞政府已宣布全國哀悼三天並調查原因。",
+          "source": "The Guardian Europe",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+          "published_at": "2026-12-12",
+          "category": "社會",
+          "is_headline": false
+        },
+        {
+          "title": "歐盟達成商業錢包政治協議 每年可望節省1500億歐元",
+          "summary": "歐盟執委會於十一日歡迎歐洲議會與歐盟理事會就「歐洲商業錢包」（European Business Wallets）達成政治協議。該單一數位工具可讓企業在二十七個成員國間進行數位簽章、報稅與行政往來，大幅簡化跨國文書流程。",
+          "source": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+          "published_at": "2026-12-11",
+          "category": "民生",
+          "is_headline": false
+        },
+        {
+          "title": "經濟部辦歐盟強迫勞動產品規章說明會 助台商因應新制",
+          "summary": "經濟部於十一日舉辦歐盟「禁止強迫勞動產品規章」說明會，邀請歐洲法律專家為近三百位產官學代表解析規範。歐盟新制將自二零二七年十二月十四日起適用，協助廣泛參與歐洲供應鏈的台灣業者及早完善管理並深化合作。",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/postwrite/chi/452805",
+          "published_at": "2026-12-11",
+          "category": "台灣連結",
+          "is_headline": false
+        }
+      ]
+    },
+    {
+      "region": "jp",
+      "region_label": "日本",
+      "city_label": "東京",
+      "timezone": "Asia/Tokyo",
+      "articles": [
+        {
+          "title": "日本擬五年編列66.3兆日圓防衛預算 總理高市早苗盼強化國防",
+          "category": "政治國防",
+          "source": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
+          "published_at": "2026-12-11",
+          "is_headline": true,
+          "summary": "日本首相高市早苗11日表示，政府計劃自2027會計年度起的五年內，編列約66.3兆日圓防衛預算，並另撥23兆日圓用於能源、人工智慧等經濟安全與相關防衛支出，目標在2031年度將國防相關開支提升至GDP的3%。相較現行五年計畫的43兆日圓大幅增加，部分原因在於物價上漲與日圓貶值推升採購成本。財源將透過稅收成長與財政改革籌措，並須額外加稅約9000億日圓，高市已指示財務與防衛大臣研擬具體方案。"
+        },
+        {
+          "title": "Booking.com旅客2025年為日本創造6.5兆日圓經濟產值",
+          "category": "觀光經濟",
+          "source": "Nippon.com / Jiji Press",
+          "url": "https://www.nippon.com/en/articles/-/58830",
+          "published_at": "2026-12-12",
+          "is_headline": false,
+          "summary": "牛津經濟研究院為Booking.com所做的報告指出，2025年透過該平台訂房的國內外旅客，在住宿、餐飲與交通等消費及供應鏈效應下，為日本創造約6.5兆日圓產值並支撐45.4萬個就業；三大都會圈以外39縣住宿人次年增19.1%。"
+        },
+        {
+          "title": "千葉市川動物園人氣小獼猴「Punch」病逝 得年僅1歲",
+          "category": "社會生活",
+          "source": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+          "published_at": "2026-12-11",
+          "is_headline": false,
+          "summary": "曾因緊抱紅毛猩猩玩偶排解孤單而在網路爆紅的日本千葉縣市川市動植物園1歲小獼猴「Punch」，11日因罕見腸道寄生蟲感染「小袋纖毛蟲病」惡化不治。園方日前發現牠食慾不振並給藥治療，仍於11日中午急救無效辭世。"
+        },
+        {
+          "title": "「眾神東航福佑台日」24尊神尊赴日會香 深化台日宗教文化交流",
+          "category": "台灣連結",
+          "source": "中央社 CNA",
+          "url": "https://www.cna.com.tw/business/chinese/452704",
+          "published_at": "2026-12-11",
+          "is_headline": false,
+          "summary": "內政部次長吳堂安與中壢仁海宮等全台23家宮廟代表團，11日率24尊神尊赴日本展開5天宗教文化交流，參訪橫濱與東京媽祖廟及成田山新勝寺，並於13日在千葉成田舉辦「台日民俗文化論壇」，透過學術座談深化台日民間情誼。"
+        }
+      ]
+    },
+    {
+      "region": "kr",
+      "region_label": "南韓",
+      "city_label": "首爾",
+      "timezone": "Asia/Seoul",
+      "articles": [
+        {
+          "title": "南韓國會通過大法院長曹喜大彈劾案 多所大學生發聲捍衛司法獨立",
+          "category": "政治司法",
+          "source": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10967479",
+          "published_at": "2026-12-12",
+          "is_headline": true,
+          "summary": "南韓國會10日通過執政黨主導的最高法院院長曹喜大彈劾案後，高麗大學與首爾大學學生接連發表聲明反對，呼籲守護司法獨立與權力分立。執政的共同民主黨以曹喜大在2024年戒嚴期間未能捍衛司法權為由提出彈劾，但批評者認為此舉實為報復最高法院在2025年總統大選前推翻李在明無罪判決。高麗大學前學生會長張貼大字報指出彈劾不應成為對不利判決的不信任投票，多所大學學生會領袖已集會研商是否發起全國串聯行動。"
+        },
+        {
+          "title": "首爾氣溫13天來首度跌破冰點 週日迎新一波冬雨與降雪",
+          "category": "氣候生活",
+          "source": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10967448",
+          "published_at": "2026-12-12",
+          "is_headline": false,
+          "summary": "受北方冷空氣南下影響，首爾12日清晨氣溫降至攝氏零下0.3度，為13天來首度跌破冰點；江原道雪嶽山更下探零下10.4度。韓國氣象廳預測13日下午起濟州與南部地區將再迎冬雨，江原山區恐降下5至20公分大雪，提醒民眾留意路面結冰。"
+        },
+        {
+          "title": "迎接2027貝多芬逝世200週年 韓樂壇與國際名家籌劃全本系列演出",
+          "category": "藝文音樂",
+          "source": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/entertainment/20261213/star-soloists-to-bring-complete-cycle-performances-for-2027-beethoven-bicentenary",
+          "published_at": "2026-12-13",
+          "is_headline": false,
+          "summary": "為紀念2027年貝多芬逝世200週年，韓國國家交響樂團將推出受貝多芬啟發的跨世代作品音樂會；鋼琴家趙成珍、金善旭與大提琴家韓在民、林潤燦等人也將分別挑戰鋼琴協奏曲與奏鳴曲全集演出，向這位樂聖的藝術遺產致敬。"
+        },
+        {
+          "title": "川普稱美中將延長貿易休兵 擬豁免台灣與南韓關鍵半導體關稅",
+          "category": "台灣連結",
+          "source": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting",
+          "published_at": "2026-12-11",
+          "is_headline": false,
+          "summary": "美國總統川普10日表示，將在下週佛州G20峰會「川習會」前延長原定明年1月到期的美中貿易休兵。針對美方先前提出15%至35%的廣泛新關稅，川普政府擬對台灣與南韓生產的半導體及高科技產品給予豁免，以確保AI基礎建設關鍵供應鏈穩定。"
+        }
+      ]
+    },
+    {
+      "region": "tw",
+      "region_label": "台灣",
+      "city_label": "台北",
+      "timezone": "Asia/Taipei",
+      "articles": [
+        {
+          "id": "tw-01",
+          "is_headline": true,
+          "category": "政治地方",
+          "title": "雲林縣長選舉驗票落幕 張嘉郡接受敗選、劉建國拚產業與敬老福利",
+          "summary": "雲林縣長選舉重新計票於12月12日下午完成，國民黨候選人張嘉郡宣布尊重法院驗票結果、坦然接受敗選，且不會提出選舉無效訴訟，並表示未來將與劉建國共同為雲林打拚。當選人劉建國感謝法院人員、警察、選務人員及雙方驗票團隊的辛勞，讓民主再次接受檢驗。談及未來縣政優先順序，劉建國指出將優先推動環球科技大學校地再利用作為無人機與新創基地、建置醫療照護園區及雙技園區，並規劃明年1月起提高敬老卡每月點數至1000點。",
+          "source_name": "聯合新聞網",
+          "source_url": "https://udn.com/news/story/125082/9936380",
+          "published_at": "2026-12-12"
+        },
+        {
+          "id": "tw-02",
+          "is_headline": false,
+          "category": "科技政策",
+          "title": "卓榮泰：10年千億美元公私協力推2GW算力設施",
+          "summary": "因應總統賴清德提出的「台灣智慧國家行動方案」，行政院長卓榮泰12日表示，未來10年將透過公私協力投入1000億美元，建置2GW規模的先進算力基礎設施，除供大型科技產業使用，也將分配給中小微企業加速轉型升級。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612135001.aspx",
+          "published_at": "2026-12-13"
+        },
+        {
+          "id": "tw-03",
+          "is_headline": false,
+          "category": "藝文文化",
+          "title": "許程崴舞團印度巡演 《上造》結合送神儀式與西塔琴引共鳴",
+          "summary": "獲文化部支持的許程崴製作舞團12日起在印度展開巡演，首站於德里卡提卡文物館演出《上造》。作品取材自台灣民間送神儀式，並首度攜手台灣西塔琴演奏家吳欣澤現場伴奏，透過跨文化藝術對話深深觸動當地與國際觀眾。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/acul/202612130011.aspx",
+          "published_at": "2026-12-13"
+        },
+        {
+          "id": "tw-04",
+          "is_headline": false,
+          "category": "社會司法",
+          "title": "林宸佑涉共諜案獲50萬交保 檢方認仍有羈押必要提抗告",
+          "summary": "前中天主播林宸佑涉收受中國資金吸收官兵洩密，遭依《反滲透法》等罪嫌起訴並求刑12年。一審法院日前裁定50萬元交保，橋頭地檢署認仍有羈押必要已向高雄高分院提起抗告；另前海軍少將夏復翔涉共諜案12日判刑5月定讞。",
+          "source_name": "公視新聞網 PTS",
+          "source_url": "https://news.pts.org.tw/article/839715",
+          "published_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "region": "au",
+      "region_label": "澳洲",
+      "city_label": "雪梨",
+      "timezone": "Australia/Sydney",
+      "articles": [
+        {
+          "id": "au-01",
+          "is_headline": true,
+          "category": "政治社會",
+          "title": "邦代海灘恐攻週年衝擊澳洲政壇 韓森支持度飆升、艾班尼斯聲望受挫",
+          "summary": "雪梨邦代海灘去年12月14日光明節慶祝活動發生澳洲史上最嚴重恐攻事件，時隔一週年，這場悲劇已深刻改變澳洲政治版圖。最新分析指出，總理艾班尼斯（Anthony Albanese）因事件後的應對與領導表現備受檢視，聲望受到重創，首選總理支持度下滑至28%；相對地，一國黨領袖韓森（Pauline Hanson）聲勢大幅攀升，支持度躍升至26%，政黨支持度更與執政的工黨及在野聯盟形成三強鼎立之勢。",
+          "source_name": "The Guardian Australia",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/13/bondi-anniversary-terror-attack-changed-australian-politics-ntwnfb",
+          "published_at": "2026-12-13"
+        },
+        {
+          "id": "au-02",
+          "is_headline": false,
+          "category": "民生經濟",
+          "title": "網攻餘波未平 澳洲伍爾沃斯超市示警耶誕節前生鮮貨架恐現缺口",
+          "summary": "澳洲近期連環網路攻擊餘波未平，最大連鎖超市伍爾沃斯（Woolworths）13日示警，受布里斯本物流中心系統恢復進度影響，昆士蘭等州門市在耶誕節前恐出現生鮮與雜貨缺口；總理艾班尼斯則呼籲全球AI企業不應成為駭客攻擊的加速器。",
+          "source_name": "The Guardian Australia",
+          "source_url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+          "published_at": "2026-12-13"
+        },
+        {
+          "id": "au-03",
+          "is_headline": false,
+          "category": "台灣連結",
+          "title": "竹市香山濕地水鳥季登場 守護東亞至澳洲候鳥遷徙重要棲地",
+          "summary": "新竹市香山濕地水鳥季12日登場，串聯金城湖與賞蟹步道提供專業生態導覽。面積約1768公頃的香山濕地是「東亞—澳洲候鳥遷徙路線」重要停棲與覓食棲地，今年已觀察到黑面琵鷺、白琵鷺及稀有田鵐等冬候鳥現蹤。",
+          "source_name": "中央社 CNA",
+          "source_url": "https://www.cna.com.tw/news/aloc/202612120093.aspx",
+          "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "region": "sa",
+      "region_label": "南美",
+      "city_label": "聖保羅",
+      "timezone": "America/Sao_Paulo",
+      "articles": [
+        {
+          "title": "巴西國會通過財政調整案 限制支出成長並開徵數位稅",
+          "summary": "巴西國會11日頒布第143號憲法修正案，當公債占GDP比重上升時，將限制初級支出實質年增率上限為1.8%，並同步通過第6155號法案送交總統簽署。法案將對大型科技企業在巴西的數位廣告與平台營收課徵5%數位稅，並調升銀行社會貢獻稅率至25%。國會審議期間刪除了對州與市鎮轉移支付的限制，使2027年預算節流與增稅效益由原訂1,000億里奧下修至700億里奧。",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+          "published_at": "2026-12-12",
+          "category": "財經",
+          "is_headline": true
+        },
+        {
+          "title": "巴西詩人佩雷拉奪2026年海洋文學獎詩歌類首獎",
+          "summary": "巴西詩人佩雷拉（Edimilson de Almeida Pereira）11日以詩集《Porte Étoile》獲2026年海洋文學獎（Prêmio Oceanos）詩歌類首獎，抱回15萬里奧獎金。本屆共有逾三千部葡語作品角逐。",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
+          "published_at": "2026-12-11",
+          "category": "藝文",
+          "is_headline": false
+        },
+        {
+          "title": "阿根廷天主教大學聲援學者 捍衛43.4%貧窮率報告與學術自由",
+          "summary": "阿根廷天主教大學（UCA）12日公開聲援社會債務觀測站主任薩爾維亞（Agustín Salvia），反擊總統米雷伊因不滿第三季貧窮率達43.4%報告而對其進行的人身攻擊，重申捍衛學術研究與言論自由。",
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/12/catholic-university-backs-salvia-against-milei-s-attacks-over-poverty-data",
+          "published_at": "2026-12-12",
+          "category": "政治",
+          "is_headline": false
+        },
+        {
+          "title": "美銀示警巴西2027年經濟恐停滯 低成長高通膨成挑戰",
+          "summary": "中央社引述美國銀行首席巴西經濟學家貝克警告，巴西2027年GDP預估僅成長0.3%、通膨率達5.2%，恐面臨停滯性通膨與「失落的一年」。聖嬰現象與稅改推升物價，政府能否推動更具公信力的財政改革成復甦關鍵。",
+          "source": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612110027.aspx",
+          "published_at": "2026-12-11",
+          "category": "台灣連結",
+          "is_headline": false
+        }
+      ]
+    },
+    {
+      "region": "af",
+      "region_label": "非洲",
+      "city_label": "約翰尼斯堡",
+      "timezone": "Africa/Johannesburg",
+      "articles": [
+        {
+          "title": "美南非AGOA貿易僵局再起 雞肉與豬肉市場准入成談判核心",
+          "summary": "美國擬於2027年1月1日終止南非在《非洲成長與機會法》（AGOA）下的免稅優惠，南非貿易部長陶（Parks Tau）近日證實收到美方最新信函，雙方仍就雞肉與豬肉市場准入僵持。南非總統拉瑪佛沙9日在國會強調，不會為換取優惠而犧牲國內家禽與養豬戶生計，亦不會在生物安全規範與憲法轉型法案上讓步，並呼籲企業透過非洲自由貿易區、歐盟與中國等市場分散出口風險。",
+          "source": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-12-sas-agoa-standoff-circles-back-to-obama-era-chicken-and-pork-dispute/",
+          "published_at": "2026-12-12",
+          "category": "財經",
+          "is_headline": true
+        },
+        {
+          "title": "波札那啟用100MW太陽能電廠 加速邁向能源自主與綠能轉型",
+          "summary": "波札那11日在距離首都嘉柏隆里約200公里的吉瓦嫩（Jwaneng）正式啟用100MW太陽能發電廠。該國年均日照逾3,000小時，政府目標在2027年實現能源自給自足，並於2030年達成再生能源占比50%。",
+          "source": "Africanews",
+          "url": "https://www.africanews.com/2026/12/11/botswana-launches-jwaneng-100mw-solar-plant-in-push-for-energy-security/",
+          "published_at": "2026-12-11",
+          "category": "氣候生活",
+          "is_headline": false
+        },
+        {
+          "title": "塞內加爾海軍達卡外海救起194名移民 大西洋偷渡路線死亡攀升",
+          "summary": "塞內加爾海軍近日在達卡外海救起194名試圖橫渡大西洋前往歐洲的移民，使今年獲救人數達9,521人。國際移民組織指出，多國加強邊境管制迫使偷渡船隻向南繞行，2014年以來該路線已有逾7,300人喪生或失蹤。",
+          "source": "Africanews",
+          "url": "https://www.africanews.com/2026/12/10/senegal-rescues-194-migrants-off-dakar-as-atlantic-route-deaths-keep-rising/",
+          "published_at": "2026-12-11",
+          "category": "國際",
+          "is_headline": false
+        },
+        {
+          "title": "財政部更新CFC低稅負區參考名單 新增非洲索馬利蘭",
+          "summary": "台灣財政部10日公告更新受控外國企業（CFC）制度「低稅負國家或地區」參考名單，在營所稅稅率未逾14%項目中新增非洲友邦索馬利蘭共和國，並於僅就境內所得課稅項目新增茅利塔尼亞，提醒企業留意投資稅務申報。",
+          "source": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/afe/202612100073.aspx",
+          "published_at": "2026-12-10",
+          "category": "台灣連結",
+          "is_headline": false
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  const ISSUE_DATA = JSON.parse(document.getElementById("issue-data").textContent);
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  const CENTER = 210;
+  const NODE_RADIUS = 146;
+  const REGIONS = ISSUE_DATA.regions;
+
+  let activeIndex = 0;
+  let currentAngle = 0;
+  let switchTimer = null;
+  let lastFocusedElement = null;
+
+  const formatters = new Map();
+  REGIONS.forEach((r) => {
+    formatters.set(
+      r.timezone,
+      new Intl.DateTimeFormat("en-GB", {
+        timeZone: r.timezone,
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hourCycle: "h23"
+      })
+    );
+  });
+
+  function getPhaseKanji(hour) {
+    if (hour >= 5 && hour <= 10) return "朝";
+    if (hour >= 11 && hour <= 16) return "晝";
+    if (hour >= 17 && hour <= 20) return "暮";
+    return "夜";
+  }
+
+  function getTimeState(timezone, now) {
+    const parts = formatters.get(timezone).formatToParts(now);
+    let hh = "00";
+    let mm = "00";
+    let ss = "00";
+    for (let i = 0; i < parts.length; i += 1) {
+      if (parts[i].type === "hour") hh = parts[i].value;
+      else if (parts[i].type === "minute") mm = parts[i].value;
+      else if (parts[i].type === "second") ss = parts[i].value;
+    }
+    const hourNum = Number(hh) % 24;
+    return {
+      text: `${hh}:${mm}:${ss}`,
+      kanji: getPhaseKanji(hourNum)
+    };
+  }
+
+  function createSvgEl(tag, attrs) {
+    const el = document.createElementNS(SVG_NS, tag);
+    Object.keys(attrs).forEach((k) => el.setAttribute(k, attrs[k]));
+    return el;
+  }
+
+  function hydrateMasthead() {
+    const pub = ISSUE_DATA.publication;
+    document.title = `${pub.title} — ${pub.issue_number}`;
+    document.getElementById("publication-title").textContent = pub.title;
+    document.getElementById("publication-tagline").textContent = pub.tagline;
+    document.getElementById("meta-issue-number").textContent = pub.issue_number;
+    document.getElementById("meta-issue-date").textContent = pub.issue_date_display;
+    document.getElementById("stamp-issue-number").textContent = pub.issue_number;
+    document.getElementById("stamp-issue-date").textContent = pub.issue_date_display;
+    document.getElementById("footer-title").textContent = pub.title;
+    document.getElementById("footer-tagline").textContent = pub.tagline;
+    document.getElementById("footer-issue").textContent = `${pub.issue_number} · ${pub.issue_date_display}`;
+    document.getElementById("footer-regions").textContent = REGIONS.map((r) => r.region_label).join(" · ");
+  }
+
+  function buildCompassTicks() {
+    const ticksGroup = document.getElementById("compass-ticks");
+    for (let i = 0; i < 60; i += 1) {
+      const deg = i * 6;
+      const rad = (deg * Math.PI) / 180;
+      const isMajor = i % 5 === 0;
+      const rOuter = 188;
+      const rInner = isMajor ? 178 : 183;
+      const x1 = CENTER + rOuter * Math.sin(rad);
+      const y1 = CENTER - rOuter * Math.cos(rad);
+      const x2 = CENTER + rInner * Math.sin(rad);
+      const y2 = CENTER - rInner * Math.cos(rad);
+      ticksGroup.appendChild(
+        createSvgEl("line", {
+          x1: x1.toFixed(2),
+          y1: y1.toFixed(2),
+          x2: x2.toFixed(2),
+          y2: y2.toFixed(2),
+          stroke: isMajor ? "#264653" : "#1E1E1E",
+          "stroke-width": isMajor ? "1.1" : "0.65",
+          "stroke-opacity": isMajor ? "0.65" : "0.28"
+        })
+      );
+    }
+  }
+
+  function buildCompassNodes() {
+    const nodesGroup = document.getElementById("compass-nodes");
+    const step = 360 / REGIONS.length;
+    REGIONS.forEach((reg, idx) => {
+      const deg = idx * step;
+      const rad = (deg * Math.PI) / 180;
+      const cx = CENTER + NODE_RADIUS * Math.sin(rad);
+      const cy = CENTER - NODE_RADIUS * Math.cos(rad);
+
+      const g = createSvgEl("g", {
+        class: "compass-node",
+        role: "button",
+        tabindex: "0",
+        "data-index": String(idx),
+        "aria-label": `${reg.region_label} ${reg.city_label}`
+      });
+
+      const pulse1 = createSvgEl("circle", {
+        class: "compass-node-pulse compass-node-pulse-1",
+        cx: cx.toFixed(2),
+        cy: cy.toFixed(2),
+        r: "24"
+      });
+      const pulse2 = createSvgEl("circle", {
+        class: "compass-node-pulse compass-node-pulse-2",
+        cx: cx.toFixed(2),
+        cy: cy.toFixed(2),
+        r: "24"
+      });
+      const halo = createSvgEl("circle", {
+        class: "compass-node-halo",
+        cx: cx.toFixed(2),
+        cy: cy.toFixed(2),
+        r: "28"
+      });
+      const disc = createSvgEl("circle", {
+        class: "compass-node-disc",
+        cx: cx.toFixed(2),
+        cy: cy.toFixed(2),
+        r: "24"
+      });
+      const label = createSvgEl("text", {
+        class: "compass-node-label",
+        x: cx.toFixed(2),
+        y: (cy - 4.5).toFixed(2),
+        "text-anchor": "middle",
+        "dominant-baseline": "central"
+      });
+      label.textContent = reg.region_label;
+
+      const kanji = createSvgEl("text", {
+        class: "compass-node-kanji",
+        id: `node-kanji-${idx}`,
+        x: cx.toFixed(2),
+        y: (cy + 11.5).toFixed(2),
+        "text-anchor": "middle",
+        "dominant-baseline": "central"
+      });
+      kanji.textContent = "晝";
+
+      g.appendChild(pulse1);
+      g.appendChild(pulse2);
+      g.appendChild(halo);
+      g.appendChild(disc);
+      g.appendChild(label);
+      g.appendChild(kanji);
+
+      g.addEventListener("click", () => selectRegion(idx, true));
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          selectRegion(idx, true);
+        }
+      });
+
+      nodesGroup.appendChild(g);
+    });
+  }
+
+  function buildRegionPanel() {
+    const panel = document.getElementById("region-panel");
+    REGIONS.forEach((reg, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "region-card";
+      btn.setAttribute("role", "tab");
+      btn.setAttribute("data-index", String(idx));
+      btn.setAttribute("aria-selected", idx === activeIndex ? "true" : "false");
+
+      const place = document.createElement("div");
+      place.className = "region-card-place";
+      const nameEl = document.createElement("span");
+      nameEl.className = "region-card-name";
+      nameEl.textContent = reg.region_label;
+      const cityEl = document.createElement("span");
+      cityEl.className = "region-card-city";
+      cityEl.textContent = reg.city_label;
+      place.appendChild(nameEl);
+      place.appendChild(cityEl);
+
+      const clockWrap = document.createElement("div");
+      clockWrap.className = "region-card-clock-wrap";
+      const timeEl = document.createElement("span");
+      timeEl.className = "region-card-time";
+      timeEl.id = `panel-time-${idx}`;
+      timeEl.textContent = "00:00:00";
+      clockWrap.appendChild(timeEl);
+
+      const phaseEl = document.createElement("span");
+      phaseEl.className = "region-card-phase";
+      phaseEl.id = `panel-phase-${idx}`;
+      phaseEl.textContent = "晝";
+
+      btn.appendChild(place);
+      btn.appendChild(clockWrap);
+      btn.appendChild(phaseEl);
+
+      btn.addEventListener("click", () => selectRegion(idx, true));
+      panel.appendChild(btn);
+    });
+  }
+
+  function setupLeadBanner() {
+    const leadId = ISSUE_DATA.lead_article_id;
+    let foundArticle = null;
+    let foundRegion = null;
+    for (let i = 0; i < REGIONS.length; i += 1) {
+      const reg = REGIONS[i];
+      for (let j = 0; j < reg.articles.length; j += 1) {
+        if (reg.articles[j].id === leadId) {
+          foundArticle = reg.articles[j];
+          foundRegion = reg;
+          break;
+        }
+      }
+      if (foundArticle) break;
+    }
+    const banner = document.getElementById("lead-banner");
+    if (!foundArticle) {
+      banner.style.display = "none";
+      return;
+    }
+    document.getElementById("lead-banner-title").textContent = foundArticle.title;
+    document.getElementById("lead-banner-meta").textContent = `${foundRegion.region_label} · ${foundArticle.category}`;
+    banner.addEventListener("click", () => openModal(foundArticle, foundRegion));
+  }
+
+  function updateClocks() {
+    const now = new Date();
+    REGIONS.forEach((reg, idx) => {
+      const state = getTimeState(reg.timezone, now);
+      const panelTime = document.getElementById(`panel-time-${idx}`);
+      const panelPhase = document.getElementById(`panel-phase-${idx}`);
+      const nodeKanji = document.getElementById(`node-kanji-${idx}`);
+      if (panelTime) panelTime.textContent = state.text;
+      if (panelPhase) panelPhase.textContent = state.kanji;
+      if (nodeKanji) nodeKanji.textContent = state.kanji;
+
+      if (idx === activeIndex) {
+        document.getElementById("center-kanji").textContent = state.kanji;
+        document.getElementById("center-city").textContent = reg.city_label;
+        document.getElementById("center-time").textContent = state.text;
+        document.getElementById("edition-phase").textContent = state.kanji;
+        document.getElementById("edition-clock").textContent = state.text;
+      }
+    });
+  }
+
+  function renderEditionBoard(region) {
+    const board = document.getElementById("edition-board");
+    board.innerHTML = "";
+
+    const headline = region.articles.find((a) => a.is_headline) || region.articles[0];
+    const regularArticles = region.articles.filter((a) => a !== headline);
+
+    if (headline) {
+      const spread = document.createElement("article");
+      spread.className = "headline-spread";
+      spread.setAttribute("tabindex", "0");
+      spread.setAttribute("role", "button");
+
+      const rail = document.createElement("div");
+      rail.className = "headline-vertical-rail";
+      const stamp = document.createElement("span");
+      stamp.className = "headline-stamp";
+      stamp.textContent = "頭條";
+      const vcat = document.createElement("span");
+      vcat.className = headline.category === "台灣連結" ? "headline-vertical-cat is-taiwan" : "headline-vertical-cat";
+      vcat.textContent = headline.category;
+      rail.appendChild(stamp);
+      rail.appendChild(vcat);
+
+      const body = document.createElement("div");
+      body.className = "headline-body";
+
+      const topMeta = document.createElement("div");
+      topMeta.className = "headline-top-meta";
+      const catEl = document.createElement("span");
+      catEl.className = headline.category === "台灣連結" ? "cat-tag is-taiwan" : "cat-tag";
+      catEl.textContent = headline.category;
+      const dateEl = document.createElement("span");
+      dateEl.textContent = headline.published_at;
+      topMeta.appendChild(catEl);
+      topMeta.appendChild(dateEl);
+
+      const titleEl = document.createElement("h3");
+      titleEl.className = "headline-title";
+      titleEl.textContent = headline.title;
+
+      const summaryEl = document.createElement("p");
+      summaryEl.className = "headline-summary";
+      summaryEl.textContent = headline.summary;
+
+      const footer = document.createElement("div");
+      footer.className = "article-footer";
+      const sourceEl = document.createElement("span");
+      sourceEl.className = "article-source";
+      sourceEl.textContent = headline.source_name;
+      const arrowEl = document.createElement("span");
+      arrowEl.className = "article-arrow";
+      arrowEl.setAttribute("aria-hidden", "true");
+      arrowEl.textContent = "→";
+      footer.appendChild(sourceEl);
+      footer.appendChild(arrowEl);
+
+      body.appendChild(topMeta);
+      body.appendChild(titleEl);
+      body.appendChild(summaryEl);
+      body.appendChild(footer);
+
+      spread.appendChild(rail);
+      spread.appendChild(body);
+
+      spread.addEventListener("click", () => openModal(headline, region));
+      spread.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openModal(headline, region);
+        }
+      });
+
+      board.appendChild(spread);
+    }
+
+    if (regularArticles.length > 0) {
+      const grid = document.createElement("div");
+      grid.className = regularArticles.length === 2 ? "news-grid cols-2" : "news-grid";
+
+      regularArticles.forEach((article) => {
+        const card = document.createElement("article");
+        card.className = "news-card";
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("role", "button");
+
+        const top = document.createElement("div");
+        const meta = document.createElement("div");
+        meta.className = "news-card-meta";
+        const catEl = document.createElement("span");
+        catEl.className = article.category === "台灣連結" ? "cat-tag is-taiwan" : "cat-tag";
+        catEl.textContent = article.category;
+        const dateEl = document.createElement("span");
+        dateEl.textContent = article.published_at;
+        meta.appendChild(catEl);
+        meta.appendChild(dateEl);
+
+        const titleEl = document.createElement("h4");
+        titleEl.className = "news-card-title";
+        titleEl.textContent = article.title;
+
+        const summaryEl = document.createElement("p");
+        summaryEl.className = "news-card-summary";
+        summaryEl.textContent = article.summary;
+
+        top.appendChild(meta);
+        top.appendChild(titleEl);
+        top.appendChild(summaryEl);
+
+        const footer = document.createElement("div");
+        footer.className = "article-footer";
+        const sourceEl = document.createElement("span");
+        sourceEl.className = "article-source";
+        sourceEl.textContent = article.source_name;
+        const arrowEl = document.createElement("span");
+        arrowEl.className = "article-arrow";
+        arrowEl.setAttribute("aria-hidden", "true");
+        arrowEl.textContent = "→";
+        footer.appendChild(sourceEl);
+        footer.appendChild(arrowEl);
+
+        card.appendChild(top);
+        card.appendChild(footer);
+
+        card.addEventListener("click", () => openModal(article, region));
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openModal(article, region);
+          }
+        });
+
+        grid.appendChild(card);
+      });
+
+      board.appendChild(grid);
+    }
+  }
+
+  function triggerNodePulse(idx) {
+    const nodes = document.querySelectorAll(".compass-node");
+    nodes.forEach((node) => node.classList.remove("is-pulsing"));
+    const target = document.querySelector(`.compass-node[data-index="${idx}"]`);
+    if (target) {
+      void target.getBoundingClientRect();
+      target.classList.add("is-pulsing");
+    }
+  }
+
+  function selectRegion(idx, animate) {
+    const normalized = ((idx % REGIONS.length) + REGIONS.length) % REGIONS.length;
+    const prevIndex = activeIndex;
+    activeIndex = normalized;
+
+    const step = 360 / REGIONS.length;
+    const targetDeg = normalized * step;
+    let delta = ((targetDeg - (currentAngle % 360)) + 540) % 360 - 180;
+    currentAngle += delta;
+
+    const needle = document.getElementById("compass-needle");
+    needle.style.transform = `rotate(${currentAngle}deg)`;
+
+    document.querySelectorAll(".compass-node").forEach((node) => {
+      const isAct = Number(node.getAttribute("data-index")) === normalized;
+      node.classList.toggle("is-active", isAct);
+    });
+
+    document.querySelectorAll(".region-card").forEach((card) => {
+      const isAct = Number(card.getAttribute("data-index")) === normalized;
+      card.classList.toggle("is-active", isAct);
+      card.setAttribute("aria-selected", isAct ? "true" : "false");
+    });
+
+    if (animate) {
+      triggerNodePulse(normalized);
+    }
+
+    const region = REGIONS[normalized];
+    document.getElementById("edition-region-title").textContent = region.region_label;
+    document.getElementById("edition-city-sub").textContent = region.city_label;
+    document.getElementById("edition-tz").textContent = region.timezone;
+    updateClocks();
+
+    const board = document.getElementById("edition-board");
+    if (animate && prevIndex !== normalized) {
+      if (switchTimer) clearTimeout(switchTimer);
+      board.classList.add("is-switching");
+      switchTimer = setTimeout(() => {
+        renderEditionBoard(region);
+        requestAnimationFrame(() => {
+          board.classList.remove("is-switching");
+        });
+      }, 170);
+    } else {
+      renderEditionBoard(region);
+    }
+  }
+
+  function openModal(article, region) {
+    lastFocusedElement = document.activeElement;
+    const modal = document.getElementById("article-modal");
+    const kicker = document.getElementById("modal-kicker");
+    kicker.innerHTML = "";
+
+    const regBadge = document.createElement("span");
+    regBadge.className = "modal-region-badge";
+    regBadge.textContent = `${region.region_label} · ${region.city_label}`;
+    kicker.appendChild(regBadge);
+
+    if (article.is_headline) {
+      const hlBadge = document.createElement("span");
+      hlBadge.className = "modal-headline-badge";
+      hlBadge.textContent = "頭條";
+      kicker.appendChild(hlBadge);
+    }
+
+    const catSpan = document.createElement("span");
+    catSpan.className = article.category === "台灣連結" ? "cat-tag is-taiwan" : "cat-tag";
+    catSpan.textContent = article.category;
+    kicker.appendChild(catSpan);
+
+    document.getElementById("modal-title").textContent = article.title;
+    document.getElementById("modal-body").textContent = article.summary;
+    document.getElementById("modal-source-name").textContent = article.source_name;
+    document.getElementById("modal-published-at").textContent = article.published_at;
+    document.getElementById("modal-source-link").setAttribute("href", article.source_url);
+
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    document.getElementById("modal-close").focus();
+  }
+
+  function closeModal() {
+    const modal = document.getElementById("article-modal");
+    if (!modal.classList.contains("is-open")) return;
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+      lastFocusedElement.focus();
+    }
+  }
+
+  function buildFallbackArchive() {
+    const totalArticles = REGIONS.reduce((sum, r) => sum + (r.articles ? r.articles.length : 0), 0);
+    let leadTitle = "";
+    for (const r of REGIONS) {
+      const found = r.articles.find((a) => a.id === ISSUE_DATA.lead_article_id) || r.articles[0];
+      if (found) {
+        leadTitle = found.title;
+        if (found.id === ISSUE_DATA.lead_article_id) break;
+      }
+    }
+    return [
+      {
+        issue_number: ISSUE_DATA.publication.issue_number,
+        issue_date: ISSUE_DATA.publication.issue_date,
+        issue_date_display: ISSUE_DATA.publication.issue_date_display,
+        lead_title: leadTitle,
+        region_count: REGIONS.length,
+        article_count: totalArticles,
+        url: `./issues/${ISSUE_DATA.publication.issue_date}.html`
+      }
+    ];
+  }
+
+  function renderArchiveList(items) {
+    const list = document.getElementById("archive-list");
+    list.innerHTML = "";
+    const inIssuesDir = window.location.pathname.includes("/issues/");
+    items.forEach((item) => {
+      const link = document.createElement("a");
+      link.className = "archive-item";
+      let targetUrl = item.url;
+      if (inIssuesDir && targetUrl.startsWith("./issues/")) {
+        targetUrl = "./" + targetUrl.slice("./issues/".length);
+      }
+      link.setAttribute("href", targetUrl);
+
+      const dateCol = document.createElement("div");
+      dateCol.className = "archive-item-date";
+      const numEl = document.createElement("span");
+      numEl.className = "archive-item-num";
+      numEl.textContent = item.issue_number;
+      const isoEl = document.createElement("span");
+      isoEl.className = "archive-item-iso";
+      isoEl.textContent = item.issue_date;
+      dateCol.appendChild(numEl);
+      dateCol.appendChild(isoEl);
+
+      const mainCol = document.createElement("div");
+      mainCol.className = "archive-item-main";
+      const titleEl = document.createElement("div");
+      titleEl.className = "archive-item-title";
+      titleEl.textContent = item.lead_title || item.issue_date_display;
+      const statsEl = document.createElement("div");
+      statsEl.className = "archive-item-stats";
+      statsEl.textContent = `${item.issue_date_display} · ${item.region_count} 區 · ${item.article_count} 則`;
+      mainCol.appendChild(titleEl);
+      mainCol.appendChild(statsEl);
+
+      link.appendChild(dateCol);
+      link.appendChild(mainCol);
+
+      if (item.issue_date === ISSUE_DATA.publication.issue_date) {
+        const tag = document.createElement("span");
+        tag.className = "archive-item-tag";
+        tag.textContent = "本期";
+        link.appendChild(tag);
+      } else {
+        const arrow = document.createElement("span");
+        arrow.className = "archive-item-arrow";
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.innerHTML = "&#8594;";
+        link.appendChild(arrow);
+      }
+
+      list.appendChild(link);
+    });
+  }
+
+  function openArchiveModal() {
+    lastFocusedElement = document.activeElement;
+    const archiveModal = document.getElementById("archive-modal");
+    renderArchiveList(buildFallbackArchive());
+    if (window.location.protocol !== "file:") {
+      const manifestUrl = window.location.pathname.includes("/issues/") ? "./manifest.json" : "./issues/manifest.json";
+      fetch(manifestUrl, { cache: "no-cache" })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (data && Array.isArray(data.issues) && data.issues.length > 0) {
+            renderArchiveList(data.issues);
+          }
+        })
+        .catch(() => {});
+    }
+    archiveModal.classList.add("is-open");
+    archiveModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    document.getElementById("archive-modal-close").focus();
+  }
+
+  function closeArchiveModal() {
+    const archiveModal = document.getElementById("archive-modal");
+    if (!archiveModal.classList.contains("is-open")) return;
+    archiveModal.classList.remove("is-open");
+    archiveModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+      lastFocusedElement.focus();
+    }
+  }
+
+  function bindGlobalEvents() {
+    const modal = document.getElementById("article-modal");
+    const archiveModal = document.getElementById("archive-modal");
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.getElementById("archive-trigger").addEventListener("click", openArchiveModal);
+    document.getElementById("footer-archive-trigger").addEventListener("click", openArchiveModal);
+    document.getElementById("archive-modal-close").addEventListener("click", closeArchiveModal);
+    archiveModal.addEventListener("click", (e) => {
+      if (e.target === archiveModal) closeArchiveModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (modal.classList.contains("is-open")) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          closeModal();
+        }
+        return;
+      }
+      if (archiveModal.classList.contains("is-open")) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          closeArchiveModal();
+        }
+        return;
+      }
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        selectRegion(activeIndex + 1, true);
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        selectRegion(activeIndex - 1, true);
+      }
+    });
+  }
+
+  hydrateMasthead();
+  buildCompassTicks();
+  buildCompassNodes();
+  buildRegionPanel();
+  setupLeadBanner();
+  bindGlobalEvents();
+  selectRegion(0, false);
+  setInterval(updateClocks, 1000);
+})();
+</script>
+</body>
+</html>

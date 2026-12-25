@@ -2,11 +2,11 @@
   "publication": {
     "title": "世界脈動",
     "tagline": "在每個時區的晨昏裡，靜靜閱讀世界與日常。",
-    "issue_number": "第 013 期",
-    "issue_date": "2026-12-24",
-    "issue_date_display": "二〇二六年十二月二十四日"
+    "issue_number": "第 014 期",
+    "issue_date": "2026-12-25",
+    "issue_date_display": "二〇二六年十二月二十五日"
   },
-  "lead_article_id": "v13_global_01",
+  "lead_article_id": "v14_global_01",
   "regions": [
     {
       "region": "global",
@@ -15,44 +15,44 @@
       "timezone": "UTC",
       "articles": [
         {
-          "id": "v13_global_01",
+          "id": "v14_global_01",
           "is_headline": true,
           "category": "國際政治",
-          "title": "耶誕停火前夕俄軍大規模空襲烏克蘭釀17死 聯合國籲落實休兵",
-          "summary": "在美國斡旋的48小時耶誕停火生效前夕，俄羅斯自22日晚間起對烏克蘭發動大規模飛彈與無人機空襲，烏國總統澤倫斯基指出俄方發射逾300枚飛彈與攻擊無人機，造成全國至少17人喪生、數十人受傷，基輔波迪利斯基大橋受損封閉並出現緊急停電，基輔水力發電廠水壩亦成目標。俄方則稱擊落852架烏軍無人機，但重申停火協議仍將生效。聯合國秘書長古特瑞斯與北約秘書長呂特均呼籲把握假期停火契機，推動真正持久的和平。",
-          "source_name": "PBS NewsHour",
-          "source_url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
-          "published_at": "2026-12-23"
+          "title": "俄烏48小時耶誕停火互控違規 美歐啟動監測並籲延續休兵",
+          "summary": "由美國斡旋的俄烏48小時耶誕停火於23日深夜生效後，雙方24日隨即互控違反協議。俄國國防部稱烏軍持續攻擊俄軍陣地，羅斯托夫州亦傳無人機致死；烏克蘭總統澤倫斯基則指俄軍在前線動用無人機與火砲釀成傷亡，但未發射長程飛彈或滑翔炸彈，並呼籲華府施壓莫斯科落實全面停火。美軍歐洲司令部已啟動跨國情報監測機制，英、法、德與歐盟領袖亦發表聯合聲明，呼籲將停火延續至明年1月8日以利推動持久和平談判。",
+          "source_name": "AP News",
+          "source_url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "v13_global_02",
-          "is_headline": false,
-          "category": "科學生活",
-          "title": "2026年最後一輪超級月亮登場 NASA解析「月亮錯覺」",
-          "summary": "2026年最後一輪「超級月亮」於23日晚間升空，也是連續四波超級月亮中距離地球最近的一次。美國太空總署指出，滿月位於近地點時外觀可比最暗滿月大14%、亮30%，並略微推升潮汐；民眾只要在晴朗夜空即可直接觀賞。",
-          "source_name": "PBS NewsHour",
-          "source_url": "https://www.pbs.org/newshour/science/tonight-is-the-last-supermoon-of-the-year-heres-how-to-see-it",
-          "published_at": "2026-12-23"
-        },
-        {
-          "id": "v13_global_03",
+          "id": "v14_global_02",
           "is_headline": false,
           "category": "國際政治",
-          "title": "尼泊爾迎回遭以軍誤擊殉職維和官兵遺體 促聯合國徹查",
-          "summary": "4名在敘利亞南部遭以色列砲火誤擊身亡的尼泊爾籍聯合國維和官兵遺體，23日運抵加德滿都機場。尼泊爾外長卡納爾表示已向以色列與聯合國嚴正要求徹查並通報結果；以軍稱因天候與地形誤擊，雙方均已展開調查。",
-          "source_name": "AP News",
-          "source_url": "https://apnews.com/article/nepal-un-peacekeeper-bodies-israel-syria-ba397d0441fc136d321ca2dea2fd5cca",
-          "published_at": "2026-12-23"
+          "title": "聯合國1961年來首見難產新秘書長 聯大批准波拉德暫代職務",
+          "summary": "因安理會五常任理事國經11輪投票仍無法達成共識，聯合國自1961年以來首度未能如期選出新任秘書長。聯大24日鼓掌通過由蓋亞那籍資深官員波拉德自明年1月1日起擔任看守秘書長兩個月，成為聯合國81年來首位掌舵的女性。",
+          "source_name": "PBS NewsHour",
+          "source_url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "v13_global_04",
+          "id": "v14_global_03",
+          "is_headline": false,
+          "category": "藝文觀光",
+          "title": "戰火陰霾漸散 伯利恆耶誕夜迎數千人潮與觀光復甦曙光",
+          "summary": "歷經兩年因加薩戰事取消慶典後，約旦河西岸伯利恆馬槽廣場24日再度湧入數千名民眾與朝聖者慶祝耶誕夜，童軍樂隊吹奏風笛遊行。以色列觀光部預估12月將有14萬名基督徒旅客造訪，為八成仰賴觀光的當地帶來復甦希望。",
+          "source_name": "PBS NewsHour",
+          "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+          "published_at": "2026-12-24"
+        },
+        {
+          "id": "v14_global_04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "台貝續推電動巴士與智慧交通合作 打造中美洲示範國",
-          "summary": "外交部長林佳龍22日會晤訪台的貝里斯交通部長卓巴奈，樂見台貝深化電動公車與智慧交通合作。林佳龍指出將結合台灣儲能與智慧交通管理系統建構非紅供應鏈；卓巴奈則表示返國後將儘速推動台灣電巴採購招標。",
+          "title": "賴總統邀韓國瑜任特使 明年1月率跨黨派訪團赴馬紹爾群島",
+          "summary": "總統府24日宣布，總統賴清德邀請立法院長韓國瑜擔任特使，於明年1月14日至16日率外交部長林佳龍及跨黨派立委訪問友邦馬紹爾群島，出席台灣協助重建的新國會大樓啟用典禮，盼朝野攜手拓展台灣國際空間。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/aipl/202612230228.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aipl/202612240271.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -63,44 +63,44 @@
       "timezone": "America/New_York",
       "articles": [
         {
-          "id": "v13_us_01",
+          "id": "v14_us_01",
           "is_headline": true,
           "category": "經貿外交",
-          "title": "美中宣布延長貿易休戰6個月至明年7月 維持低關稅並鬆綁稀土管制",
-          "summary": "川普政府23日宣布，美國與中國同意將貿易休戰期再延長6個月至2027年7月10日，這也是川普與中國國家主席習近平在邁阿密G20峰會場邊會晤約一週後的最新進展。根據協議，雙方將維持較低關稅稅率並放寬出口管制，涵蓋電動車、戰機與飛彈製造所需的中國稀土產品。美國財長貝森特與貿易代表葛里爾表示，延長休戰可避免經濟遭受不必要干擾；不過美國國會剛通過擴大對中AI晶片出口管制法案，川普尚未簽署。",
-          "source_name": "PBS NewsHour",
-          "source_url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-          "published_at": "2026-12-23"
-        },
-        {
-          "id": "v13_us_02",
-          "is_headline": false,
-          "category": "氣候交通",
-          "title": "暴雪與龍捲風襲美中南部及東岸 耶誕返鄉航空與公路交通受阻",
-          "summary": "強烈冬季風暴23日橫掃美國中西部並伴隨德州龍捲風，重創耶誕假期交通。愛荷華州中部降雪逾23公分，明尼蘇達州發生近200起車禍；德州賈斯珀郡龍捲風損毀逾百棟房屋釀1死，全美近5萬架次航班備戰天候延誤。",
+          "title": "川普表態將簽對中AI晶片出口管制法案 北京怒批背離共識揚言反制",
+          "summary": "在美中剛宣布將貿易休戰延長6個月至2027年7月後，美國總統川普24日接受專訪時明確表示，儘管國會通過的先進AI晶片與製造設備出口管制法案可能引發許多問題，他仍不會動用否決權並將簽署成法。該法案旨在防止高階運算晶片透過第三方流入中國。北京隨即強烈譴責此舉嚴重背離川習共識、破壞全球半導體供應鏈穩定，並警告將採取反制措施，使剛緩和的美中經貿關係再生變數。",
           "source_name": "AP News",
-          "source_url": "https://apnews.com/article/snow-rain-tornado-texas-weather-christmas-travel-b6f5cac849e1807df84455ea1d38fcf4",
-          "published_at": "2026-12-23"
+          "source_url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "v13_us_03",
+          "id": "v14_us_02",
           "is_headline": false,
-          "category": "藝文生活",
-          "title": "好萊塢傳奇影星兼奧斯卡名導克林伊斯威特辭世 享耆壽96歲",
-          "summary": "美國好萊塢巨星兼奧斯卡金獎導演克林伊斯威特22日於加州卡梅爾自宅安詳辭世，享耆壽96歲。他以「緊急追捕令」硬漢形象聞名，後憑「殺無赦」與「登峰造擊」兩度奪得奧斯卡最佳導演與影片，90多歲仍持續執導。",
+          "category": "美國政治",
+          "title": "聯邦法官下令ICE恢復線上追蹤系統 禁令讓拘留移民「人間蒸發」",
+          "summary": "美國麻州聯邦法官布羅斯24日裁定，要求移民暨海關執法局（ICE）恢復線上追蹤系統中數千名待遣返拘留者的關押位置。法官指出，政府9月起秘密移除相關資訊，恐導致移民遭長期拘留並喪失尋求法律救濟的機會。",
           "source_name": "PBS NewsHour",
-          "source_url": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96",
+          "source_url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+          "published_at": "2026-12-24"
+        },
+        {
+          "id": "v14_us_03",
+          "is_headline": false,
+          "category": "科學生活",
+          "title": "美國FDA明年將裁決首款迷幻藥成分憂鬱症新藥 盼助數百萬患者",
+          "summary": "美國食品藥物管理局（FDA）已受理以迷幻蘑菇成分「裸蓋菇素」研製的頑固型憂鬱症新藥申請，目標於明年7月初作出裁決。該藥獲加速審查憑證並未見審查障礙，若順利核准將成為美國史上首款獲批的迷幻醫療藥物。",
+          "source_name": "PBS NewsHour",
+          "source_url": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression",
           "published_at": "2026-12-23"
         },
         {
-          "id": "v13_us_04",
+          "id": "v14_us_04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "台美關稅談判翻轉傳產劣勢 葉俊顯：藉AI與非紅供應鏈升級",
-          "summary": "國發會主委葉俊顯23日表示，台美關稅談判讓台灣享有與美FTA締約國相當待遇，今年前11月出口年增47.4%，工業產品在美進口市占升至8.6%。政府將持續輔導傳產與微型企業切入AI及非紅供應鏈升級。",
+          "title": "美國會通過晶片出口管制法案 經濟部評估對台灣經濟影響有限",
+          "summary": "針對美國參眾兩院近日通過多項晶片出口管制法案，經濟部貿易署副署長胡啟娟24日表示，台灣AI供應鏈廠商主要客戶皆為美國企業，受管制的東南亞客戶占比極低，初步評估對台影響有限，政府將持續密切掌握配套措施。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/afe/202612230267.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aipl/202612240216.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -113,42 +113,42 @@
         {
           "id": "uk-20261224-01",
           "is_headline": true,
-          "category": "政治",
-          "title": "打破唐寧街傳統 英相伯納姆赴遊民機構發表首支耶誕談話",
-          "summary": "英國首相伯納姆23日打破歷任首相在唐寧街耶誕樹前錄影的慣例，前往倫敦東部遊民機構發表任內首支耶誕談話，重申耶誕節前為英格蘭露宿者提供安置路線。數據顯示，11月已有約5,800名露宿者（占六成）獲床位或支援，較前月增75%，但距全面達標仍有差距。伯納姆已編列三年8.74億英鎊預算，預計耶誕節前備妥近6,400張床位；保守黨黨魁巴登諾克則在愛沙尼亞基地向駐軍及節慶執勤人員致意。",
-          "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
+          "category": "國防",
+          "title": "英國擴增155處國防設施禁飛區 賦權駐軍即時擊落敵對無人機",
+          "summary": "英國國防部24日宣布，即日起針對全英155處國防部與軍工設施劃設「反無人機禁飛區」，依《國家安全法》與《武裝部隊法》賦權駐守官兵無須等待警方支援，即可即時攔截或擊落具威脅性的空、陸、水下無人載具。政府並將於未來四年透過國防投資計畫加碼4.7億英鎊強化基地防護，包含投入2.4億英鎊建置強化反無人機系統，2027年亦將擴大禁飛範圍；適逢耶誕夜上路，國防部也特別豁免耶誕老人通行。",
+          "source_name": "GOV.UK",
+          "source_url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
           "published_at": "2026-12-24"
         },
         {
-          "id": "uk-20261223-02",
+          "id": "uk-20261224-02",
           "is_headline": false,
-          "category": "政治",
-          "title": "威脅事件升溫 英國改革黨魁法拉吉將獲公費武裝隨扈保護",
-          "summary": "ITV News 23日獲悉，因針對本人的安全威脅升高，英國改革黨黨魁法拉吉將獲得納稅人資助的倫敦都會區警察局王室與專家保護指揮部（Rasp）武裝隨扈保護。今年7月改革黨成員威德康比遭殺害後，政要維安標準再度引發熱議。",
-          "source_name": "ITV News",
-          "source_url": "https://www.itv.com/news/2026-12-23/farage-set-to-receive-taxpayer-funded-armed-security",
-          "published_at": "2026-12-23"
-        },
-        {
-          "id": "uk-20261223-03",
-          "is_headline": false,
-          "category": "氣候生活",
-          "title": "暖冬改寫英國生態 蘇格蘭唧唧柳鶯30年間暴增逾1400%",
-          "summary": "蘇格蘭自然署23日公布數據顯示，受暖化與林地擴張影響，原多於南歐或北非過冬的候鳥「唧唧柳鶯」在蘇格蘭數量30年來大增1,442.9%。英國皇家鳥類保護協會提醒，暖冬雖利於部分鳥類北移，卻重創高山物種生存。",
+          "category": "外交",
+          "title": "俄羅斯軍事法庭傳喚前英國防大臣華萊士 控其「協助恐怖主義」",
+          "summary": "英國前國防大臣華萊士24日透露，接獲俄方律師電郵通知，莫斯科第二西部軍區軍事法庭已將他列入當日開庭名單，控其「協助恐怖主義」。華萊士痛批此舉是俄方因前線失利而企圖恐嚇政敵的絕望手段，並重申堅定支持烏克蘭抗俄立場。",
           "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "uk-20261222-04",
+          "id": "uk-20261224-03",
+          "is_headline": false,
+          "category": "交通",
+          "title": "勞資協商取得進展 倫敦地鐵皮卡迪利線跨年夜罷工喊卡",
+          "summary": "原定跨年夜舉行的倫敦地鐵皮卡迪利線罷工24日宣布取消。交通工會TSSA日前因一名員工遭解僱號召罷工，經與倫敦交通局協商後，資方同意檢討反詐欺單位運作並持續對話；倫敦市長沙迪克汗表達歡迎，確保跨年疏運順暢無虞。",
+          "source_name": "ITV News",
+          "source_url": "https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off",
+          "published_at": "2026-12-24"
+        },
+        {
+          "id": "uk-20261224-04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "台灣半導體濾網廠鈺祥獲英國BSI ISO 59004循環經濟查核肯認",
-          "summary": "深耕半導體無塵室微污染防治的鈺祥企業（7909）22日表示，旗下再生濾網產品系統通過英國標準協會（BSI）ISO 59004:2024循環經濟查核，成為BSI在台首家獲此肯認的企業，展現台灣半導體供應鏈永續轉型實力。",
+          "title": "台英學者共推幼兒永續共讀 興大圖書館奪金雕影展銀獎",
+          "summary": "國立中興大學圖書館攜手英國學者約翰・西拉傑－布拉奇福德教授共同策劃「為孩子的未來共讀」計畫，透過戶外故事漫步將氣候變遷與節水等永續議題融入幼兒繪本探索，24日獲頒2026年第10屆金雕影展「永續微電影獎」銀獎。",
           "source_name": "中央社 CNA",
-          "source_url": "https://howlife.cna.com.tw/financial/20261222s005.aspx",
-          "published_at": "2026-12-22"
+          "source_url": "https://www.cna.com.tw/postwrite/chi/453957",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -162,41 +162,41 @@
           "id": "de-20261223-01",
           "is_headline": true,
           "category": "政治",
-          "title": "德國AfD地方執政人事再爆爭議 司法部長聘用前科犯任辦公室主任",
-          "summary": "德國二戰後首個由極右翼另類選擇黨（AfD）執政的薩克森－安哈特邦再爆人事爭議。德媒23日披露，邦司法部長布雷默聘用曾因駕車衝撞左翼示威者並肇事逃逸、於2024年遭判緩刑7個月的前AfD青年團領袖卡塞爾擔任辦公室主任。卡塞爾曾推廣「再移民」大規模驅逐理念，專家憂心其任職司法體系恐接觸機敏法律資訊；邦司法部僅證實新主任為約聘人員，拒評前科是否影響適任性。",
-          "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+          "title": "德國聯邦政府說明《德義行動計畫》進度 深化AI晶片與國防工業合作",
+          "summary": "德國聯邦議院23日公布聯邦政府對綠黨書面質詢的回覆，詳細說明今年1月簽署的《德義行動計畫》執行進度。在科研與技術領域，德義雙方聚焦人工智慧、半導體與微電子及量子科技合作，並於歐盟《工業加速法》、汽車產業方案與《關鍵原材料法》等議程協調立場。此外，兩國國防部亦在飛彈與彈藥、海事戰力、地面作戰系統及防空飛彈等優先領域共同擔任領銜角色，持續強化雙邊與歐盟層級的戰略協作。",
+          "source_name": "Deutscher Bundestag",
+          "source_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1247162",
           "published_at": "2026-12-23"
         },
         {
           "id": "de-20261223-02",
           "is_headline": false,
-          "category": "民生",
-          "title": "耶誕節孤獨感成社會隱憂 德國民間配對計畫促成逾10萬次陪伴",
-          "summary": "德國之聲（DW）23日報導，德國75歲以上及18至40歲族群各有約五分之一經常感到孤獨，耶誕佳節更易加劇身心痛感。為此，德國民間發起「沒人獨自過節」免費社群配對計畫，迄今已促成逾10萬次節慶交流。",
-          "source_name": "DW",
-          "source_url": "https://www.dw.com/en/mental-health-christmas-loneliness-harms-wellbeing/a-80280976",
-          "published_at": "2026-12-23"
-        },
-        {
-          "id": "de-20261223-03",
-          "is_headline": false,
-          "category": "交通",
-          "title": "柏林拚無人駕駛商轉 Verne攜手Uber與Pony.ai明春啟動路測",
-          "summary": "德國聯邦機動車輛管理局已核發Level 4高度自動駕駛測試許可，新創Verne預計2027年春季起攜手小馬智行（Pony.ai）與Uber在柏林市中心及三行政區展開無人計程車路測，目標於2027年底前推出純無人駕駛商業服務。",
+          "category": "生活",
+          "title": "告別近30年電視新聞頻道 德國公共媒體tagesschau24年底轉型純數位",
+          "summary": "配合德國廣電《改革國家條約》，開播近30年的公共新聞頻道「tagesschau24」於23日播畢最後線性電視新聞，年底正式熄燈；明年1月起將轉型「tagesschau live」，於官網與YouTube提供即時直播。",
           "source_name": "Tagesschau",
-          "source_url": "https://www.tagesschau.de/inland",
+          "source_url": "https://www.youtube.com/watch?v=bUBIuW0uDIE",
           "published_at": "2026-12-23"
         },
         {
-          "id": "de-20261223-04",
+          "id": "de-20261224-03",
+          "is_headline": false,
+          "category": "體育",
+          "title": "單季轟61球助拜仁奪雙冠 凱恩獲《衛報》評選2026全球最佳男足球員",
+          "summary": "英格蘭前鋒哈利・凱恩憑藉2025至2026賽季為德甲拜仁慕尼黑攻入61球、德國盃決賽上演帽子戲法助隊奪得國內雙冠王及金球獎等亮眼表現，24日榮登《衛報》2026年全球百大男足球員榜首，並已與拜仁完成續約至2029年。",
+          "source_name": "The Guardian",
+          "source_url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+          "published_at": "2026-12-24"
+        },
+        {
+          "id": "de-20261224-04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "台灣設計能量閃耀德國 臺師大博士生勇奪紅點設計青年獎雙肯定",
-          "summary": "國立臺灣師範大學23日宣布，設計學系博士生胡庭耀在蘇文清教授指導下，以品牌識別〈億家水電〉及結合馬年生肖與減量永續概念的酒禮包裝〈陪伴長酒〉，雙雙榮獲「2026德國紅點設計獎・青年獎」，展現台灣新世代設計實力。",
+          "title": "中國科大連霸「技職之光」 視傳系兩團隊奪德國紅點最高榮譽",
+          "summary": "教育部第22屆「技職之光」頒獎結果出爐，中國科技大學共獲4組競賽卓越獎居全國之冠；其中視傳系兩組團隊以《山有狩》與《藷式生活》雙雙摘下德國紅點品牌暨傳達設計獎「Best of the Best」最高榮譽，展現台灣設計實力。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/postwrite/chi/453843",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/postwrite/chi/453943",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -210,8 +210,8 @@
           "id": "fr-20261223-01",
           "is_headline": true,
           "category": "政治",
-          "title": "法國宣布2027總統大選新時程 提前一週於4月11日舉行首輪投票",
-          "summary": "法國總統府艾麗榭宮於12月23日發布新聞稿宣布，經重新磋商各政黨與政治勢力意見後，正式調整2027年法國總統大選投票日期。第一輪投票將由原訂的4月18日提前一週至4月11日（週日）舉行，第二輪決選則訂於4月25日登場。瓜德羅普、馬丁尼克、法屬圭亞那與法屬玻里尼西亞等海外省及屬地，將因應時差提前一天於週六進行投票。官方指出，候選人取得參選資格所需的「連署推薦期」將於2027年1月底選舉召集令公布隔日正式展開。",
+          "title": "法國總統府公布2027年大選時程 首輪投票定於4月11日舉行",
+          "summary": "法國總統府艾麗榭宮於12月23日發布新聞稿宣布，經與各政治勢力再次磋商後，正式拍板2027年法國總統大選第一輪投票定於4月11日週日舉行，第二輪決選則訂於4月25日週日登場。為因應時差，瓜地洛普、馬丁尼克、法屬圭亞那、聖皮耶與密克隆、聖巴泰勒米、聖馬丁及法屬玻里尼西亞等海外領地選民，將提前於週六進行投票。此外，候選人須取得民選官員連署的「推薦期」，將於2027年1月底正式公布召集選民法令後的隔日啟動。",
           "source_name": "Élysée",
           "source_url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
           "published_at": "2026-12-23"
@@ -219,32 +219,22 @@
         {
           "id": "fr-20261223-02",
           "is_headline": false,
-          "category": "政治",
-          "title": "法國首設總統大選委託投票申請期限 兩輪投票前週五午夜截止",
-          "summary": "法國政府公共服務網12月23日更新公告，配合2027年總統大選新時程，首設委託投票（procuration）申請期限，藉以減輕地方政府選務負擔。選民須分別於4月9日及4月23日午夜前完成線上或警局申請。",
+          "category": "民生消費",
+          "title": "法國2027年冬季折扣季延長至5週 1月6日正式開跑",
+          "summary": "法國政府公共服務網站12月23日更新公告指出，依據12月22日發布的最新部會法令，2027年法國冬季折扣季將破例由原本的4週延長至5週，於明年1月6日上午8時起跑至2月9日止；線上電商同步適用全國時程，部分邊境省份與海外領地另訂開跑日。",
           "source_name": "Service Public",
-          "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A19184",
+          "source_url": "https://www.service-public.fr/particuliers/actualites/A17952",
           "published_at": "2026-12-23"
         },
         {
-          "id": "fr-20261223-03",
-          "is_headline": false,
-          "category": "民生",
-          "title": "法國2027年冬季折扣季破例延長至五週 1月6日正式開跑",
-          "summary": "法國政府公共服務網12月23日公布，依最新部會命令，2027年冬季折扣季（soldes d'hiver）將破例由四週延長至五週，自1月6日上午8時起至2月9日止。實體門市與電商平台皆適用，東部四省與海外領地則依當地時程啟動。",
-          "source_name": "Service Public",
-          "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A17952",
-          "published_at": "2026-12-23"
-        },
-        {
-          "id": "fr-20261222-04",
+          "id": "fr-20261224-03",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "台灣赴歐旅遊買氣升溫 巴黎名列國人最愛歐洲前三航點",
-          "summary": "旅遊業者易遊網12月22日公布2026年前三季機票銷售數據，顯示台灣旅客赴歐洲長線機票銷量較去年同期成長14%，其中法國巴黎與倫敦、米蘭並列最受國人青睞的熱門航點。業者看好半自助跟團與自由行趨勢，持續拓展歐洲當地參團服務。",
+          "title": "台灣藝術家首登里昂燈光節主展 黃詩硯光雕結合布農歌謠綻放巴黎之外",
+          "summary": "國立臺灣師範大學12月24日宣布，美術系校友黃詩硯受邀參與第27屆法國里昂燈光節，成為首位登上官方主展單元的台灣藝術家。她以結合手繪動畫與布農族傳統歌謠的光雕作品《穿山越嶺》於聖保羅車站展出，駐法代表郝培芝亦受邀出席點燈儀式。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/ahel/202612220155.aspx",
-          "published_at": "2026-12-22"
+          "source_url": "https://www.cna.com.tw/postwrite/chi/454057",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -255,44 +245,44 @@
       "timezone": "Europe/Brussels",
       "articles": [
         {
-          "id": "eu-20261222-01",
+          "id": "eu-20261224-01",
           "is_headline": true,
-          "category": "經貿",
-          "title": "歐盟年底撥付逾290億歐元復甦資金 助八國衝刺綠能與數位轉型",
-          "summary": "歐盟執委會於12月22日宣布，依據「復甦與韌性基金」（RRF）向比利時、西班牙、葡萄牙、愛爾蘭、立陶宛、賽普勒斯、馬爾他與斯洛維尼亞等八個成員國撥付逾290億歐元最終款項，作為「下一代歐盟」（NextGenerationEU）計畫年底收官前的關鍵資金。其中葡萄牙與斯洛維尼亞已全數達成改革目標並領取100%配額，西班牙則獲撥213億歐元，用以持續推進潔淨能源轉型、數位基礎建設與社會韌性投資，鞏固歐洲整體經濟競爭力。",
-          "source_name": "European Commission",
-          "source_url": "https://malta.representation.ec.europa.eu/news/commission-disburses-more-eur29-billion-belgium-cyprus-ireland-lithuania-malta-portugal-spain-and-2026-12-22_en",
-          "published_at": "2026-12-22"
+          "category": "科技隱私",
+          "title": "荷蘭法院裁定全面禁售Meta智慧眼鏡 批恐導致大規模隱私侵害",
+          "summary": "荷蘭阿姆斯特丹法院於12月24日裁定，立即禁止Meta在荷蘭境內銷售內建攝影機的智慧眼鏡，並禁止該公司使用荷蘭居民的錄影畫面訓練AI模型。法院指出，這類外觀與普通眼鏡無異的穿戴裝置極易在他人不知情下進行偷拍，造成大規模且結構性的隱私侵害，使民眾無法在公共場合「毫無顧忌地做自己」。若Meta未於明年1月18日前配合禁令，將面臨每日10萬歐元、最高1000萬歐元的罰款；Meta則強調產品符合歐盟GDPR規範並將提出上訴。",
+          "source_name": "The Guardian Europe",
+          "source_url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "eu-20261223-02",
+          "id": "eu-20261224-02",
           "is_headline": false,
-          "category": "外交",
-          "title": "歐盟發布第九份免簽機制報告 首度全面檢視64國並收緊喬治亞限制",
-          "summary": "歐盟執委會12月23日發布第九份《簽證暫停機制報告》，首度全面檢視64個享有申根免簽的國家與地區。報告指喬治亞民主倒退且未改善，執委會已啟動程序擬將其外交與公務護照持有人之免簽暫停措施延長並收緊24個月，以維護邊境安全。",
+          "category": "氣候生活",
+          "title": "丹麥部長指積極減碳未拖累經濟 高就業與工業碳稅並行帶動電動車熱潮",
+          "summary": "丹麥代理稅務與經濟成長部長阿加德12月24日表示，該國推動2030年減碳70%的積極氣候目標並未削弱經濟，反而在近乎創紀錄的就業率、高於歐盟平均的成長與低公共債務下展現韌性；政府數據顯示工業碳稅正有效減排並推升電動車市占逾九成。",
+          "source_name": "The Guardian Europe",
+          "source_url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+          "published_at": "2026-12-24"
+        },
+        {
+          "id": "eu-20261223-03",
+          "is_headline": false,
+          "category": "政治",
+          "title": "保加利亞與羅馬尼亞入盟將滿20週年 歐盟執委會讚深化貿易與區域安全",
+          "summary": "歐盟執委會12月23日發布新聞稿，紀念保加利亞與羅馬尼亞將於2027年1月1日迎來加入歐盟20週年。執委會指出，兩國二十年來在文化、政治與經濟層面豐富了歐盟，為公民帶來更多貿易與旅遊機會，並大幅強化歐洲整體的安全與團結。",
           "source_name": "European Commission",
-          "source_url": "https://home-affairs.ec.europa.eu/news/commission-reports-partner-countries-compliance-visa-free-travel-requirements-2026-12-23_en",
+          "source_url": "https://enlargement.ec.europa.eu/news/bulgaria-and-romania-celebrate-20-years-european-union-2026-12-23_en",
           "published_at": "2026-12-23"
         },
         {
-          "id": "eu-20261222-03",
-          "is_headline": false,
-          "category": "社會",
-          "title": "瑞典脫歐後居留拒簽率居歐盟之冠 逾2,600名英國公民申請遭駁回",
-          "summary": "歐盟執委會12月22日公布最新統計顯示，英國公民在瑞典申請脫歐後居留權的拒簽率居歐盟各國之冠，累計2,672件申請遭駁回、至少458人遭驅逐出境。英國政府及民間團體正敦促瑞典重新檢視《脫歐協議》執行標準。",
-          "source_name": "The Guardian Europe",
-          "source_url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
-          "published_at": "2026-12-22"
-        },
-        {
-          "id": "eu-20261223-04",
+          "id": "eu-20261224-04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "深化台捷醫療合作 馬偕攜手商研院簽署MOU拓展歐洲市場",
-          "summary": "為深化台捷健康產業合作，馬偕紀念醫院12月23日與商研院簽署合作備忘錄（MOU），捷克台灣商會副會長李雲鵬到場見證。雙方將結合臨床經驗與國際網絡，推動智慧醫療與人才培育，協助台灣醫療科技落地捷克及歐洲市場。",
+          "title": "比利時漫畫家不畏中國脅迫持續挺台 專訪喻創作者如「煤礦裡的金絲雀」",
+          "summary": "比利時政治漫畫家Lectrr於12月24日接受中央社專訪，分享過去三年與駐歐盟兼駐比利時代表處合作，以幽默畫作諷刺中國扭曲聯大第2758號決議與破壞海底電纜等對台施壓行徑。他強調漫畫家如同煤礦裡的金絲雀，絕不因脅迫而噤聲。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/ahel/202612230293.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aopl/202612240042.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -305,42 +295,42 @@
         {
           "id": "jp_1",
           "is_headline": true,
-          "category": "政經財稅",
-          "title": "日本2027年度預算案規模衝上151.7兆日圓 創歷史新高",
-          "summary": "日本首相高市早苗二十三日表示，政府二〇二七年度預算案的一般會計支出預計達創紀錄的一百五十一兆七千億日圓，較二〇二六年度初始預算的一百二十二兆三千零九十二億日圓大幅攀升。支出增加主因當局改採初始預算與追加預算一體編列，並擴大國防經費及成長領域投資。稅收方面預估將逼近一百兆日圓，超過九十九兆日圓但未達百兆大關，不足部分擬發行三十九兆五千億日圓新國債支應，內閣會議預計週五拍板定案。",
+          "category": "外交國防",
+          "title": "因應區域安保嚴峻 日本大幅調高駐日美軍經費分擔至逾1.6兆日圓",
+          "summary": "日本政府消息人士二十四日透露，日美兩國政府計畫將二〇二七年度起五年間的駐日美軍駐留經費分擔額（俗稱溫馨預算）定為逾一兆六千億日圓，較現行五年期的一兆零五百五十一億日圓大幅攀升。川普政府先前在談判中曾要求日方負擔約三兆日圓，東京當局則認為在周邊安全環境日益嚴峻下，有必要強化美日同盟與基地防護及設施升級，相關經費將納入週五內閣會議預定通過的二〇二七年度預算案。",
           "source_name": "Nippon.com",
-          "source_url": "https://www.nippon.com/en/articles/-/59443",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.nippon.com/en/articles/-/59484",
+          "published_at": "2026-12-24"
         },
         {
           "id": "jp_2",
           "is_headline": false,
-          "category": "經貿供應鏈",
-          "title": "未經許可出口金屬鎵 中國對兩家日企開罰逾五億人民幣",
-          "summary": "中國商務部二十三日宣布，信越化學工業旗下子公司與贛州三德稀土實業因未經許可出口半導體關鍵材料金屬鎵，違反出口管制法，分別遭罰約四點四五億及七千三百五十五萬人民幣，凸顯日中緊張正持續衝擊在華日企營運。",
-          "source_name": "Nippon.com",
-          "source_url": "https://www.nippon.com/en/articles/-/59432",
-          "published_at": "2026-12-23"
+          "category": "財經治理",
+          "title": "防範激進股東干預 日本擬修《公司法》大幅拉高股東提案門檻",
+          "summary": "日本法務省諮詢委員會二十三日敲定《公司法》修正草案，擬取消持有三百個表決權即可提案的規定，僅保留百分之一表決權門檻。東證指數企業提案最低投資額中位數將從六千五百萬日圓飆升至約十二億日圓，預計明年上半年送交國會審議。",
+          "source_name": "The Japan Times",
+          "source_url": "https://www.japantimes.co.jp/business/2026/12/24/japan-shareholder-rights-curb/",
+          "published_at": "2026-12-24"
         },
         {
           "id": "jp_3",
           "is_headline": false,
-          "category": "交通生活",
-          "title": "日本通勤人數回升至疫前水準 年輕世代外出卻創新低",
-          "summary": "日本國土交通省調查顯示，二〇二五年受僱者平日通勤次數回升至每日零點六五次，三大都會區大眾運輸使用率亦重返三成水準；然而受網購普及影響，整體與二十歲族群外出次數皆創一九八七年統計以來新低，顯見生活型態轉變。",
+          "category": "藝文生活",
+          "title": "動畫稱霸2026日本電影票房 《吉伊卡哇》劇場版狂賣195億日圓奪冠",
+          "summary": "根據娛樂網站統計，二〇二六年日本前五大賣座電影中動畫片即佔三席。七月上映的《吉伊卡哇電影版：人魚島的秘密》以一百九十五點四億日圓票房稱冠；同時濱口龍介等導演的獨立製片亦在國際影展大放異彩，展現日本影壇商業與藝術雙軌活力。",
           "source_name": "The Japan Times",
-          "source_url": "https://www.japantimes.co.jp/news/2026/12/23/japan/commuting-outing-survey/",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.japantimes.co.jp/culture/2026/12/24/film/2026-film-anime-tv-franchise-chiikawa-godzilla-indie-festivals/",
+          "published_at": "2026-12-24"
         },
         {
           "id": "jp_4",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "日本沖繩明年1月舉行大規模撤離演練 日媒稱以台灣有事為前提",
-          "summary": "日本政府宣布明年一月二十二日至二十三日將於沖繩與先島群島舉行大規模居民撤離演練，涵蓋石垣、宮古島與與那國等五市町村及九州七縣、山口縣約一百三十個機關。時事通信社指出，此演練係以「台灣有事」為前提進行模擬。",
+          "title": "日本新版安保三文書高度關切台海 外交部表達歡迎與感謝",
+          "summary": "日本政府日前通過新版「安保三文書」，首度寫入中國透過實戰演習提升行動熟練度，並將台灣列為共享普世價值的重要夥伴與珍貴友人。我外交部二十四日對此表示歡迎與感謝，強調將持續深化台日合作，共同維護印太區域和平穩定。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/aopl/202612230358.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aipl/202612240333.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -353,42 +343,42 @@
         {
           "id": "kr_1",
           "is_headline": true,
-          "category": "政經政策",
-          "title": "南韓政府拍板將韓國銀行遷往世宗市 央行工會怒批損及獨立性",
-          "summary": "南韓總理韓成淑二十三日宣布第二波公共機構地方遷移計畫，將把首都圈一百七十四個機構與約三萬五千名員工遷往地方以促進區域均衡發展，其中南韓央行「韓國銀行」等二十七個機構將遷往世宗市，韓國產業銀行與金融監督院等則續留首爾。此決定引發央行強烈反彈，韓國銀行工會宣告對李在明政府展開全面抗爭並啟動罷工投票程序，約一千兩百名員工晚間於首爾總部外集會，工會領袖更剃髮抗議央行獨立性遭侵蝕。",
-          "source_name": "The Korea Times",
-          "source_url": "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan",
-          "published_at": "2026-12-23"
+          "category": "外交國防",
+          "title": "川普剛批美韓關係不公 盧比歐致電南韓外長重申同盟「堅若磐石」",
+          "summary": "美國國務卿盧比歐二十三日與新任南韓外交部長林雄淳通話，重申美國對美韓同盟「堅若磐石的承諾」，強調雙方關係奠基於共同防禦條約、深厚經貿紐帶與民主自由價值。上週美國總統川普在佛州會晤南韓總統李在明時，曾抱怨美韓貿易逆差及駐韓美軍費用分擔不公，甚至暗示不排除撤軍；盧比歐與林雄淳此次通話則同意於下月林雄淳訪美期間，就去年十月峰會聯合聲明落實及北韓無核化等議題續行磋商。",
+          "source_name": "Yonhap News",
+          "source_url": "https://en.yna.co.kr/view/AEN20261225000300315",
+          "published_at": "2026-12-25"
         },
         {
           "id": "kr_2",
           "is_headline": false,
-          "category": "觀光消費",
-          "title": "首爾冬季慶典點亮市中心 帶動光化門夜間消費與人潮激增",
-          "summary": "首爾市政府二十三日表示，二零二六首爾冬季慶典自十一日開幕以來，首五日帶動光化門與清溪川一帶夜間流動人口大增近四成，周邊刷卡消費年增百分之十九點一；前十日累計吸引四百三十二萬人次造訪，光化門市場買氣亦飆升逾五成。",
-          "source_name": "The Korea Times",
-          "source_url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261223/seoul-winter-festival-lifts-nighttime-spending-in-heart-of-capital",
-          "published_at": "2026-12-23"
+          "category": "社會民生",
+          "title": "反對彈劾大法院長 南韓24校大學生發起首爾街頭遊行捍衛三權分立",
+          "summary": "來自南韓至少二十四所大學的數千名學生二十三日晚間於首爾新村集結並遊行至國會，抗議執政黨推動彈劾最高法院大法院長曹喜大。截至晚間十時共約八千五百人參與，學生強調此舉非關黨派或個人，而是為捍衛憲政三權分立與民主原則。",
+          "source_name": "The Korea Herald",
+          "source_url": "https://www.koreaherald.com/article/10979686",
+          "published_at": "2026-12-24"
         },
         {
           "id": "kr_3",
           "is_headline": false,
-          "category": "氣候民生",
-          "title": "濟州島月初遭豪雨冰雹重創 李在明劃定三處特別災區助復原",
-          "summary": "南韓總統李在明二十三日將濟州島西歸浦市三處本月初遭豪雨、冰雹與強風重創的地區劃定為特別災區，使其具備獲得中央財政援助與救災補助的資格；青瓦台表示政府將儘速敲定復原方案，協助受災農民早日恢復農作生產。",
-          "source_name": "The Korea Herald",
-          "source_url": "https://www.koreaherald.com/article/10978895",
-          "published_at": "2026-12-23"
+          "category": "藝文娛樂",
+          "title": "BTS巡演吸金7.7億美元、AI虛擬歌手奪冠 盤點2026年K-POP六大焦點",
+          "summary": "《韓國時報》二十四日回顧年度K-POP六大事件：防彈少年團全員退伍後以《ARIRANG》回歸並創七點七一五億美元巡演票房卻婉拒角逐葛萊美；AI生成企劃MEOMURU奪音樂節目冠軍引發熱議，促使著作權協會明年起限制AI作品登記。",
+          "source_name": "The Korea Times",
+          "source_url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261224/6-stories-that-defined-k-pop-in-2026",
+          "published_at": "2026-12-24"
         },
         {
           "id": "kr_4",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "AI供應鏈緊密分工 台韓今年前11月雙邊貿易首破千億美元",
-          "summary": "IEAT台韓經貿聯誼會二十二日剖析亞太產業新局，指出受全球人工智慧供應鏈緊密分工帶動，今年前十一月台韓雙邊貿易總額達一千三百八十八億美元，台灣自南韓進口達一千零三十七億美元，雙雙首度突破千億美元大關。",
+          "title": "南韓前11月外籍遊客破2115萬人次 台灣224萬人次穩居第3大客源",
+          "summary": "南韓文化體育觀光部二十四日公布，今年前十一個月累計訪韓外國遊客達兩千一百一十五萬人次，年增百分之二十一點四。其中中國以六百五十七萬人次居首、日本三百八十九萬人次次之，台灣遊客達兩百二十四萬人次，穩居南韓第三大國際客源市場。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/postwrite/chi/453940",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aopl/202612240306.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -401,42 +391,42 @@
         {
           "id": "tw-01",
           "is_headline": true,
-          "category": "財經",
-          "title": "普發1萬時程出爐 財部：5管道領取、1/20起分流登記",
-          "summary": "財政部23日公布116年度「AI紅利全民共享」普發現金新台幣1萬元領取時程與5種管道，包含登記入帳、直接入帳、ATM領現、郵局領現及造冊發放。立法院已同意相關預算先行動支，明年1月8日至12日將先開放特定偏鄉造冊登記，1月20日至24日開放網站依身分證與居留證尾數分流預登記，25日起全面開放登記。預登記與直接入帳者將於1月26日首批入帳，ATM及郵局領現則分別於2月15日與22日啟動，讓多數民眾於農曆春節前領取。",
+          "category": "政治",
+          "title": "賴總統主持全社會防衛韌性會議 明年演訓深化軍民整合",
+          "summary": "總統賴清德24日主持全社會防衛韌性委員會第10次會議後裁示四大重點，要求明年演訓持續深化軍民整合，加強跨部會、跨區域及公私部門協作，並適度導入複合式情境。賴總統指示行政院督導各部會強化跨主軸銜接，檢視標準作業程序與資源調度機制；同時擴大地方政府、民間團體與能源、通訊、運輸等關鍵企業參與，並針對海底電纜、資安與災害應變深化國際交流，善用AI、衛星通訊與無人載具提升整體應變效能。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/afe/202612230309.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aipl/202612240337.aspx",
+          "published_at": "2026-12-24"
         },
         {
           "id": "tw-02",
           "is_headline": false,
-          "category": "政治",
-          "title": "《病主法》修正案三讀通過 不插管、急救由自己決定",
-          "summary": "立法院22日三讀通過《病人自主權利法》部分條文修正案，共修正8條條文，明定未來家屬不得代為撤回或變更預立醫療決定，並將醫療機構或醫師從「得」處置改為「應」執行，同時擴大諮商管道與推動電子化，強化病人善終自主權。",
-          "source_name": "公視新聞網 PTS",
-          "source_url": "https://news.pts.org.tw/article/841159",
-          "published_at": "2026-12-22"
+          "category": "資安",
+          "title": "暗網兜售逾422萬筆台灣診所病患個資 開價2000美元",
+          "summary": "中國大陸地下交易論壇「長安不夜城」近期出現大量台灣診所病患個資，駭客自21日起陸續張貼，24日更宣稱打包99個資料庫、共逾422萬筆含身分證號與地址等資料，開價2000美元。資安專家研判恐涉及共用醫療系統平台漏洞。",
+          "source_name": "聯合新聞網 UDN",
+          "source_url": "https://udn.com/news/story/7315/9960864",
+          "published_at": "2026-12-24"
         },
         {
           "id": "tw-03",
           "is_headline": false,
-          "category": "國際",
-          "title": "報復美方 大陸喊擴大稀土出口管制",
-          "summary": "路透23日引述消息人士指出，為報復美國國會通過限制先進AI晶片及製造設備輸陸法案，北京正考慮祭出更嚴格的稀土出口管制甚至全面禁令，並評估將含有中國稀土但在海外製造的晶片設備納入管制，恐衝擊全球半導體供應鏈。",
-          "source_name": "聯合新聞網 UDN",
-          "source_url": "https://udn.com/news/story/6809/9959067",
+          "category": "民生",
+          "title": "台灣松下湖口廠火災停工 工會抗議資方推合意離職",
+          "summary": "台灣松下多層材料湖口廠11月發生火災後暫時無法復工，工會24日在廠區前抗議，指資方僅願提供略高於法定最低標準的補償並要求簽署合意離職，將犧牲舊制員工權益，要求提高至9個月。新竹縣政府已安排明年1月7日調解。",
+          "source_name": "公視新聞網 PTS",
+          "source_url": "https://news.pts.org.tw/article/841523",
           "published_at": "2026-12-24"
         },
         {
           "id": "tw-04",
           "is_headline": false,
-          "category": "觀光",
-          "title": "高雄跨國鐵道觀光宣傳 促日韓旅客人次成長逾3成",
-          "summary": "高雄市觀光局23日表示，自2023年起攜手高捷與日本京阪控股、江之電、南海電鐵及韓國機場鐵道等5大日韓業者合作，透過車站廣告互換與跨境票券整合搶攻客源，帶動近4年日韓旅客造訪高雄人次平均成長約3至4成。",
+          "category": "交通",
+          "title": "桃園機場年旅運量首破5000萬人次 寫下歷史新里程碑",
+          "summary": "桃園國際機場公司24日表示，受惠國際觀光與商務需求持續升溫，桃機今年累計旅運量自15日以4880萬人次改寫2019年紀錄後，24日首度跨越5000萬人次大關，平均每日服務近14萬人次旅客，未來將持續推動第3航廈建設。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/ahel/202612230202.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aloc/202612240315.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -449,32 +439,32 @@
         {
           "id": "au-01",
           "is_headline": true,
-          "category": "資安",
-          "title": "澳洲網攻危機升溫 稅務局與證監會等政府機構耶誕期間關閉線上服務",
-          "summary": "澳洲12月遭遇嚴峻網路攻擊潮，過去一個月逾百家機構通報資料外洩，整體網攻數量較去年同期暴增七成。澳洲證券與投資委員會（ASIC）、稅務局（ATO）、聯邦財政部及就業部等關鍵機關相繼宣布，於耶誕新年假期暫時關閉部分線上服務與入口網站以降低風險。此外，墨爾本華特伊麗莎白霍爾醫學研究所坦承捐血者醫療紀錄遭竊，連鎖寵物用品商Petbarn及維州政府信託機構State Trustees亦傳出客戶資料外洩。",
+          "category": "政治",
+          "title": "維州議會攻防激烈 一國黨聯手綠黨工黨延後表決保釋法",
+          "summary": "澳洲維多利亞州議會24日上演激烈攻防，一國黨（One Nation）再度聯手工黨與綠黨，表決通過將自由黨國家黨聯盟政府提出的「一犯即押」保釋修正案延後至明年2月審議，引發執政黨議員強烈不滿。維州檢察總長痛批一國黨向進步派靠攏、漠視治安，但一國黨反擊拒絕為倉促立法背書。此前，維州政府在首週會期已成功通過擴大「成人罪責、成人刑期」適用範圍及加強職場保護等三項法案，其餘法案則留待明年續審。",
           "source_name": "The Guardian Australia",
-          "source_url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/24/victorian-politics-coalition-one-nation-pass-adult-time-bill-ntwnfb",
+          "published_at": "2026-12-24"
         },
         {
           "id": "au-02",
           "is_headline": false,
-          "category": "氣候生活",
-          "title": "熱浪轉為強風暴雨 雪梨將迎14年來最涼耶誕節並助緩解林火",
-          "summary": "歷經數週三波熱浪後，澳洲東南部迎來強風暴雨與顯著降溫。氣象局預估雪梨25日耶誕節最高溫僅攝氏21度，將創14年來最涼紀錄，同時發布新州沿海危險長浪警報；及時降雨與降溫也助維州與塔斯馬尼亞州消防員控制野火。",
+          "category": "民生",
+          "title": "新變異株PJ.2.1擴散 澳洲耶誕前夕新冠確診與住院數大增",
+          "summary": "澳洲耶誕前夕新冠疫情升溫，疾管中心報告顯示11月全國病例激增51%，過去一週新州與維州通報數分別上升24%與32%。衛生當局研判主因為群體免疫力下降及新變異株PJ.2.1擴散，但尚無證據顯示重症風險更高。",
           "source_name": "The Guardian Australia",
-          "source_url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
           "published_at": "2026-12-24"
         },
         {
           "id": "au-03",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "聯發國際人事調整 陳聖中升任總經理並規劃2027年進軍澳洲開首店",
-          "summary": "台灣手搖飲集團聯發國際23日宣布人事調整，由原代理總經理陳聖中升任集團總經理，持續推動茶飲、餐食及供應鏈三大引擎成長。旗下新品牌UG截至今年底全球已達百店，並積極推進澳洲市場布局，規劃於2027年開出澳洲首店。",
+          "title": "台電連12年奪運動推手獎 旗下女羽好手雪梨挑戰賽包辦冠亞",
+          "summary": "台電24日連續12年榮獲運動部「運動推手獎」三大獎肯定，展現深耕體壇80年成果。台電今年除有17名選手與教練代表台灣出征名古屋亞運外，女羽好手陳肅諭、董秋彤更在2026年澳洲雪梨羽球挑戰賽包辦女單冠亞軍。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/afe/202612230333.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/postwrite/chi/454026",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -487,42 +477,42 @@
         {
           "id": "sa-20261223-01",
           "is_headline": true,
-          "category": "政治外交",
-          "title": "巴西總統魯拉公布第四任期新內閣名單 桑塔納將掌總統府民事辦公室",
-          "summary": "巴西總統府二十三日公布總統魯拉第四任期新內閣九名首長名單，聯邦參議員桑塔納將出任總統府民事辦公室主任，聯邦眾議員霍夫曼接掌社會發展與抗飢餓部，洛佩斯則執掌總統府社會傳播秘書處。此前魯拉已確認前民事辦公室主任科斯塔出任礦業與能源部長、大使法萊羅接任外交部長，並延攬銀行家特拉布科掌財政部。至此魯拉新內閣已有十八名部長確定，將於明年一月上任，藉此擴大中間派政黨合作並穩固國會多數支持。",
-          "source_name": "Agência Brasil",
-          "source_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+          "category": "財經金融",
+          "title": "阿根廷動用18億美元對中貨幣互換 拼2027年償債資金全數到位",
+          "summary": "面對明年1月即將到期的44億美元外債壓力，阿根廷經濟部長卡普托23日證實，政府將動用對中貨幣互換額度中的18億美元支應償債，並強調2027年總計249億美元的融資需求已獲保障。因國家風險溢價仍高，阿國暫不發行國內美元債，改結合國際貨幣基金撥付的8.45億美元、拉美開發銀行2.5億美元貸款及200億美元美阿貨幣互換協議，總統米萊亦宣布備妥1200億美元金融防護盾以穩定選前匯市。",
+          "source_name": "Buenos Aires Times",
+          "source_url": "https://www.batimes.com.ar/news/economy/argentina-turns-to-china-swap-as-caputo-seeks-2027-debt-funding.phtml",
           "published_at": "2026-12-23"
         },
         {
-          "id": "sa-20261222-02",
+          "id": "sa-20261224-02",
           "is_headline": false,
-          "category": "政治經濟",
-          "title": "阿根廷參院法定人數不足 美阿互惠貿易協定審議延至明年二月",
-          "summary": "阿根廷政府原定二十二日在參議院推動審議「美阿互惠貿易與投資協定」，卻因執政黨自由前進黨未能爭取共和提案黨與激進公民聯盟支持，加上暴風雨影響議員出席而法定人數不足流會。反對派批評該協定義務不對等，審議預計延至明年二月。",
-          "source_name": "Buenos Aires Times",
-          "source_url": "https://batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
-          "published_at": "2026-12-22"
-        },
-        {
-          "id": "sa-20261222-03",
-          "is_headline": false,
-          "category": "民生交通",
-          "title": "巴西銀行業公布歲末佳節營業時間 即時支付系統Pix全年無休",
-          "summary": "巴西銀行業聯合會二十二日公布年末假期營業安排，平安夜二十四日實體分行僅上午營業兩小時，耶誕節、三十一日及元旦全面暫停臨櫃服務，直至明年一月四日恢復正常。民眾仍可透過網路銀行辦理業務，即時支付系統Pix亦於假日全天候照常運作。",
+          "category": "人權司法",
+          "title": "巴西軍法與司法部正式致歉 平反1964年九名中國公民遭錯捕案",
+          "summary": "巴西高等軍事法院與司法部於22日儀式上，正式就1964年軍政府時期錯捕並驅逐九名中國商務人士與記者一事致歉。高等軍事法院院長瑪麗亞・伊麗莎白承認當年軍法系統未落實正當程序，距事發62年後終獲司法平反，中國駐巴西大使亦表達感謝。",
           "source_name": "Agência Brasil",
-          "source_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
-          "published_at": "2026-12-22"
+          "source_url": "https://agenciabrasil.ebc.com.br/en/direitos-humanos/noticia/2026-12/brazil-acknowledges-wrongful-arrest-nine-chinese-under-dictatorship",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "sa-20261223-04",
+          "id": "sa-20261224-03",
+          "is_headline": false,
+          "category": "氣候生活",
+          "title": "巴西里約熱浪酷暑達最高第5級警戒 學者示警極端高溫為「無聲災難」",
+          "summary": "巴西里約熱內盧23日起首度啟動最高等級的「第5級高溫警戒」，24日體感溫度高達攝氏46度，市府透過手機簡訊呼籲民眾補水並開放降溫據點。里約聯邦大學氣象學者利博納蒂警告，高溫是無聲災難，過去20年已造成巴西14大都會區逾5萬人死亡。",
+          "source_name": "Agência Brasil",
+          "source_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+          "published_at": "2026-12-24"
+        },
+        {
+          "id": "sa-20261224-04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "聖嬰現象加劇洪災 玻利維亞暴洪致三十五名礦工受困金礦",
-          "summary": "受聖嬰現象引發豪雨影響，玻利維亞拉巴斯以北約三百二十公里的馬皮里鎮發生暴洪，至少六人喪生、恐六十人失蹤。當地一座地下金礦遭河水倒灌，三十五名礦工沿通風井爬至礦坑高處待援，當局正調派專業機具全力搶救。",
+          "title": "巴西南部暴雨釀洪災2死逾430人撤離 伊泰普水壩大洩洪",
+          "summary": "巴西南馬托格羅索州連日豪雨引發洪災，已造成至少2人死亡、逾430人撤離，全州79城中有65城受災且40處道路封閉。鄰近巴拉納州亦因巴拉納河暴漲影響約2500人，由巴西與巴拉圭共營的伊泰普水力發電廠23日開啟雙道洩洪以調節水位。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/news/aopl/202612230171.aspx",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.cna.com.tw/news/aopl/202612240024.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     },
@@ -533,44 +523,44 @@
       "timezone": "Africa/Johannesburg",
       "articles": [
         {
-          "id": "af-20261223-01",
+          "id": "af-20261224-01",
           "is_headline": true,
-          "category": "政治司法",
-          "title": "奈及利亞上訴法院維持禁選裁定 反對派總統參選人阿布巴卡爾選情生變",
-          "summary": "距離一月十六日總統大選僅剩數週，奈及利亞首都阿布加的上訴法院二十三日駁回反對派要角阿布巴卡爾的上訴，維持聯邦高等法院先前的裁定，認定其所屬非洲民主大會黨（ADC）領導層選舉無效，連帶使阿布巴卡爾的總統候選人資格遭撤銷。儘管該黨發言人堅稱提名依然有效並可再向最高法院上訴，但若阿布巴卡爾最終無法參選，將使現任總統提努布在選戰中少去一位來自北部的重要對手，並恐加劇當地選前司法爭議與政局動盪。",
+          "category": "國際外交",
+          "title": "衣索比亞向埃及索賠逾225億美元 指控惡意阻撓尼羅河水利計畫",
+          "summary": "尼羅河水資源爭端再度升溫，衣索比亞水利部長伊特法24日指控埃及透過施壓國際放款機構，惡意阻撓衣國發起的水利與電力開發計畫，造成逾225億美元經濟損失，將循外交與法律途徑向開羅索賠。衣國興建巨型水壩長期引發埃及憂慮下游水資源安全，雙方談判陷入僵局；近期衣國更指控埃及、蘇丹與厄利垂亞支持「提格雷人民解放陣線」發動攻勢，使這條全長約6650公里、流經11國的非洲大河再添地緣緊張。",
           "source_name": "Africanews",
-          "source_url": "https://www.africanews.com/2026/12/23/nigeria-court-upholds-bar-on-opposition-presidential-hopeful-atiku-abubakar/",
-          "published_at": "2026-12-23"
+          "source_url": "https://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "af-20261223-02",
+          "id": "af-20261224-02",
           "is_headline": false,
-          "category": "衛生民生",
-          "title": "肯亞連續四十二天無新增伊波拉病例 正式宣布疫情結束籲解除旅遊限制",
-          "summary": "肯亞政府二十三日宣布，自最後一名伊波拉病患於十一月十一日康復出院後，全國已連續四十二天無新增病例，疫情正式結束。該國自十月通報首例以來共累計九例確診、兩人病逝。衛生部長杜阿萊呼籲各國儘速解除對肯亞旅客的入境與旅遊限制。",
-          "source_name": "Africanews",
-          "source_url": "https://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
-          "published_at": "2026-12-23"
+          "category": "社會治安",
+          "title": "南非知名健身網紅平安夜在約翰尼斯堡遇刺身亡 警方鎖定關係人追查",
+          "summary": "在Instagram擁有240萬追蹤者的南非健身網紅皮薩內，24日清晨被發現陳屍於約翰尼斯堡克羅斯比非正式聚落，警方證實其遭刺傷身亡。皮薩內生前曾發文憂心遭跟蹤者威脅，豪登省警方表示已掌握線索並鎖定一名關係人持續追查行凶動機。",
+          "source_name": "Daily Maverick",
+          "source_url": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "af-20261223-03",
+          "id": "af-20261224-03",
           "is_headline": false,
           "category": "氣候生活",
-          "title": "南非耶誕假期東西部天氣兩樣情 西部飆四十度高溫內陸防雷陣雨",
-          "summary": "南非氣象局二十三日發布耶誕週末天氣預警，指北開普省與西開普省將迎來攝氏三十六度至四十度極端高溫，呼籲開普敦民眾與遊客注意防曬補水；內陸豪登省及東部則仍有陣雨與雷暴，提醒假期出遊駕駛留意路況安全。",
-          "source_name": "Daily Maverick",
-          "source_url": "https://www.dailymaverick.co.za/article/2026-12-23-scorching-heat-in-the-west-thunderstorms-inland-what-to-expect-this-christmas/",
-          "published_at": "2026-12-23"
+          "title": "濃重霾害籠罩開羅 埃及首都連續兩日居全球空汙最嚴重城市",
+          "summary": "瑞士空氣品質監測機構IQAir數據顯示，埃及首都開羅24日連續第二天高居全球主要城市空汙榜首，上午PM2.5濃度更達世衛組織年均標準的82倍以上。埃及環境部指出逆溫與南風使交通及燒稻草廢氣滯留地面，呼籲長幼與呼吸道患者避免外出。",
+          "source_name": "Africanews",
+          "source_url": "https://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
+          "published_at": "2026-12-24"
         },
         {
-          "id": "af-20261222-04",
+          "id": "af-20261224-04",
           "is_headline": false,
           "category": "台灣連結",
-          "title": "埃及重大考古發現 拉美西斯二世妻兒三千二百年王室石棺出土",
-          "summary": "埃及考古團隊歷經五年挖掘，近日在深達十一公尺的豎井墓穴內，發現距今約三千二百年的王室石棺，墓主為古埃及法老拉美西斯二世的妻子與兒子卡埃姆瓦塞特。其中王子石棺規模壯觀且保存近乎完整，再掀古埃及文物熱潮。",
+          "title": "北醫附醫16醫師接力赴史瓦帝尼 結合智慧醫療守護友邦心臟健康",
+          "summary": "台北醫學大學附設醫院自2025年1月啟動史瓦帝尼心臟內科支援計畫，迄今已有16名醫師輪流遠征非洲看診與培訓人才。團隊服務據點已從首都姆巴巴內拓展至第二大城曼齊尼，並導入TAIP-X智慧醫療平台與電子病歷，深化台史醫衛合作。",
           "source_name": "中央社 CNA",
-          "source_url": "https://www.cna.com.tw/video/news/4358004",
-          "published_at": "2026-12-22"
+          "source_url": "https://www.cna.com.tw/news/ahel/202612240295.aspx",
+          "published_at": "2026-12-24"
         }
       ]
     }
